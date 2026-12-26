@@ -1,0 +1,2624 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Trắc nghiệm Khởi nghiệp &amp; Văn hóa Kinh doanh — 190 câu hỏi</title>
+<meta name="description" content="Hệ thống ôn tập và thi thử trắc nghiệm học phần Khởi nghiệp và Văn hóa kinh doanh gồm 190 câu hỏi phân theo 10 chương, hoạt động offline và dễ dàng chia sẻ." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3EKN%3C/text%3E%3C/svg%3E" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    background: var(--background, #f3f5f4);
+    color: var(--foreground, #111827);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  body[data-theme="dark"] {
+    --bg-surface: var(--card, #182026);
+    --bg-page: var(--background, #0f1418);
+    --bg-subtle: var(--secondary, #212c34);
+    --bg-hover: #28353f;
+    --ink: var(--foreground, #f1f5f9);
+    --ink-muted: var(--muted-foreground, #94a3b8);
+    --line: var(--border, #2a3742);
+    --accent: #14b8a6;
+    --accent-strong: #0d9488;
+    --accent-soft: rgba(20, 184, 166, 0.14);
+    --accent-ink: #042f2e;
+    --ok: #22c55e;
+    --ok-soft: rgba(34, 197, 94, 0.14);
+    --ok-text: #86efac;
+    --err: #ef4444;
+    --err-soft: rgba(239, 68, 68, 0.14);
+    --err-text: #fca5a5;
+    --warn: #f59e0b;
+    --warn-soft: rgba(245, 158, 11, 0.14);
+    --warn-text: #fcd34d;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.35);
+    --shadow-md: 0 8px 24px rgba(0,0,0,0.35);
+    background: var(--bg-page);
+    color: var(--ink);
+  }
+
+  body[data-theme="light"] {
+    --bg-surface: var(--card, #ffffff);
+    --bg-page: var(--background, #f3f5f4);
+    --bg-subtle: var(--secondary, #eef2f1);
+    --bg-hover: #e4ebe9;
+    --ink: var(--foreground, #0f172a);
+    --ink-muted: var(--muted-foreground, #475569);
+    --line: var(--border, #dce3e1);
+    --accent: var(--primary, #0f766e);
+    --accent-strong: #115e59;
+    --accent-soft: rgba(15, 118, 110, 0.09);
+    --accent-ink: #ffffff;
+    --ok: #15803d;
+    --ok-soft: #ecfdf3;
+    --ok-text: #166534;
+    --err: #dc2626;
+    --err-soft: #fef2f2;
+    --err-text: #991b1b;
+    --warn: #b45309;
+    --warn-soft: #fffbeb;
+    --warn-text: #92400e;
+    --shadow-sm: 0 1px 2px rgba(15,23,42,0.05);
+    --shadow-md: 0 10px 28px rgba(15,23,42,0.08);
+    background: var(--bg-page);
+    color: var(--ink);
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  button { cursor: pointer; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .hidden { display: none !important; }
+
+  /* Layout Shell */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .topbar-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0.65rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: none;
+    border: none;
+    padding: 0.25rem 0;
+    text-align: left;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .brand-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-sub {
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  .topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+  }
+
+  .icon-btn {
+    height: 36px;
+    min-width: 36px;
+    padding: 0 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .icon-btn:hover { background: var(--bg-subtle); border-color: var(--ink-muted); }
+  .icon-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  /* Surfaces & Typography */
+  .card {
+    background: var(--bg-surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .hero {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(1.45rem, 3.4vw, 1.95rem);
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+
+  .hero p {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 0.95rem;
+    max-width: 65ch;
+  }
+
+  .stats-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+
+  .stats-strip strong {
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .resume-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1rem;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+  }
+
+  .resume-info { font-size: 0.9rem; }
+  .resume-info strong { color: var(--accent); }
+  .resume-actions { display: flex; gap: 0.5rem; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 42px;
+    padding: 0.55rem 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: transform 0.08s ease, background-color 0.15s ease, border-color 0.15s ease;
+    text-decoration: none;
+  }
+
+  .btn:hover:not(:disabled) { background: var(--bg-subtle); }
+  .btn:active:not(:disabled) { transform: scale(0.985); }
+  .btn svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-color: var(--accent);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--accent-strong);
+    border-color: var(--accent-strong);
+  }
+
+  .btn-sm {
+    min-height: 34px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.82rem;
+    border-radius: 8px;
+  }
+
+  .btn-lg {
+    min-height: 48px;
+    padding: 0.7rem 1.4rem;
+    font-size: 1rem;
+  }
+
+  .btn-ghost {
+    border-color: transparent;
+    background: transparent;
+    color: var(--ink-muted);
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: var(--bg-subtle);
+    color: var(--ink);
+  }
+
+  .btn-danger {
+    color: var(--err-text);
+    border-color: var(--err);
+    background: var(--err-soft);
+  }
+
+  /* Setup Sections */
+  .setup-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .section-meta {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Mode Switch */
+  .mode-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+
+  .mode-card {
+    text-align: left;
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: var(--bg-surface);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .mode-card:hover { background: var(--bg-subtle); }
+  .mode-card.active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .mode-card strong { font-size: 0.95rem; display: flex; align-items: center; gap: 0.4rem; }
+  .mode-card span { font-size: 0.82rem; color: var(--ink-muted); line-height: 1.38; }
+
+  /* Source Quick Tabs */
+  .source-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .chip {
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+    transition: all 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .chip:hover:not(:disabled) {
+    color: var(--ink);
+    background: var(--bg-subtle);
+  }
+
+  .chip.active {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-color: var(--accent);
+  }
+
+  /* Chapter List */
+  .chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .chap-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 0.65rem 0.75rem;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+    user-select: none;
+  }
+
+  .chap-item:hover { background: var(--bg-subtle); }
+  .chap-item.selected {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .chap-check {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    border-radius: 5px;
+    border: 1.5px solid var(--ink-muted);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+    background: var(--bg-surface);
+    color: var(--accent-ink);
+  }
+
+  .chap-item.selected .chap-check {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .chap-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .chap-name {
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .chap-count {
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Options Row */
+  .controls-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.9rem;
+    align-items: end;
+  }
+
+  .field-label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+    margin-bottom: 0.4rem;
+  }
+
+  .seg-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .seg-btn {
+    flex: 1;
+    min-width: 48px;
+    min-height: 36px;
+    padding: 0.25rem 0.55rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    font-size: 0.84rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .seg-btn:hover { background: var(--bg-subtle); }
+  .seg-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .select-input {
+    width: 100%;
+    min-height: 38px;
+    padding: 0.4rem 0.7rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    font-size: 0.88rem;
+  }
+
+  .toggles-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .toggle input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 36px;
+    height: 20px;
+    border-radius: 999px;
+    background: var(--line);
+    position: relative;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .toggle input::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+  }
+
+  .toggle input:checked { background: var(--accent); }
+  .toggle input:checked::after { transform: translateX(16px); }
+
+  .launch-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .launch-summary {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+  }
+  .launch-summary strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+  .launch-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  /* Quiz View */
+  .quiz-progress-bar {
+    height: 5px;
+    width: 100%;
+    background: var(--bg-subtle);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+  }
+
+  .quiz-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    transition: width 0.25s ease;
+  }
+
+  .quiz-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .quiz-counter {
+    font-weight: 700;
+    font-size: 0.92rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .quiz-badges {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+  }
+
+  .timer-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    background: var(--bg-subtle);
+    border: 1px solid var(--line);
+  }
+
+  .timer-pill.urgent {
+    background: var(--err-soft);
+    color: var(--err-text);
+    border-color: var(--err);
+  }
+
+  .quiz-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  @media (min-width: 860px) {
+    .quiz-layout.with-nav {
+      grid-template-columns: minmax(0, 1fr) 248px;
+    }
+  }
+
+  .q-card {
+    padding: 1.4rem;
+  }
+
+  .q-tags {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .q-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.26rem 0.62rem;
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    color: var(--ink-muted);
+    min-width: 0;
+    line-height: 1.35;
+  }
+
+  .star-btn {
+    flex-shrink: 0;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    color: var(--ink-muted);
+    border-radius: 8px;
+    height: 32px;
+    padding: 0 0.65rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .star-btn:hover { background: var(--bg-subtle); color: var(--ink); }
+  .star-btn.active {
+    background: var(--warn-soft);
+    border-color: var(--warn);
+    color: var(--warn-text);
+  }
+  .star-btn svg { width: 15px; height: 15px; }
+
+  .q-text {
+    margin: 0 0 1.2rem;
+    font-size: clamp(1.04rem, 2.2vw, 1.18rem);
+    font-weight: 700;
+    line-height: 1.48;
+  }
+
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding: 0.85rem 1rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: var(--bg-surface);
+    color: var(--ink);
+    min-height: 52px;
+    font-size: 0.96rem;
+    line-height: 1.45;
+    transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+  }
+
+  .opt-btn:hover:not(:disabled):not(.locked) {
+    background: var(--bg-subtle);
+    border-color: var(--ink-muted);
+  }
+  .opt-btn:active:not(:disabled):not(.locked) { transform: scale(0.992); }
+  .opt-btn.locked { cursor: default; }
+
+  .opt-letter {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--bg-subtle);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    transition: all 0.14s ease;
+  }
+
+  .opt-content { flex: 1; min-width: 0; }
+  .opt-mark { font-size: 0.82rem; font-weight: 700; flex-shrink: 0; margin-top: 3px; }
+
+  .opt-btn.selected {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .opt-btn.selected .opt-letter {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .opt-btn.correct {
+    border-color: var(--ok);
+    background: var(--ok-soft);
+    color: var(--ok-text);
+  }
+  .opt-btn.correct .opt-letter {
+    background: var(--ok);
+    color: #fff;
+  }
+
+  .opt-btn.wrong {
+    border-color: var(--err);
+    background: var(--err-soft);
+    color: var(--err-text);
+  }
+  .opt-btn.wrong .opt-letter {
+    background: var(--err);
+    color: #fff;
+  }
+
+  .note-box {
+    margin-top: 1rem;
+    padding: 0.75rem 0.95rem;
+    border-radius: 10px;
+    background: var(--warn-soft);
+    border: 1px solid var(--warn);
+    color: var(--warn-text);
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  .feedback-box {
+    margin-top: 1rem;
+    padding: 0.7rem 0.95rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .feedback-box.ok { background: var(--ok-soft); color: var(--ok-text); }
+  .feedback-box.err { background: var(--err-soft); color: var(--err-text); }
+
+  .q-nav-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+
+  .kbd-hint {
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+    margin-top: 0.75rem;
+    display: none;
+  }
+  @media (min-width: 720px) { .kbd-hint { display: block; } }
+
+  kbd {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.72rem;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    background: var(--bg-subtle);
+  }
+
+  /* Navigator Panel */
+  .nav-panel {
+    padding: 1rem;
+  }
+
+  .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+    gap: 0.35rem;
+    max-height: 360px;
+    overflow-y: auto;
+    padding-right: 2px;
+  }
+
+  .nav-dot {
+    height: 34px;
+    border-radius: 7px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    font-size: 0.78rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    position: relative;
+    display: grid;
+    place-items: center;
+    color: var(--ink-muted);
+  }
+  .nav-dot:hover { background: var(--bg-subtle); color: var(--ink); }
+  .nav-dot.current { outline: 2px solid var(--accent); outline-offset: 1px; color: var(--ink); }
+  .nav-dot.answered { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); }
+  .nav-dot.ok { background: var(--ok-soft); border-color: var(--ok); color: var(--ok-text); }
+  .nav-dot.err { background: var(--err-soft); border-color: var(--err); color: var(--err-text); }
+  .nav-dot.starred::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--warn);
+  }
+
+  .nav-legend {
+    margin-top: 0.75rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.8rem;
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+  }
+  .legend-dot {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .legend-dot i {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+    border: 1px solid var(--line);
+  }
+
+  /* Result View */
+  .result-hero {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.25rem;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  @media (max-width: 560px) {
+    .result-hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+      justify-items: center;
+    }
+  }
+
+  .score-ring {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+  .score-ring svg {
+    width: 120px;
+    height: 120px;
+    transform: rotate(-90deg);
+  }
+  .score-ring-val {
+    position: absolute;
+    text-align: center;
+    line-height: 1.1;
+  }
+  .score-ring-val strong {
+    display: block;
+    font-size: 1.7rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+  .score-ring-val span {
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+    font-weight: 600;
+  }
+
+  .result-title { margin: 0 0 0.25rem; font-size: 1.35rem; font-weight: 800; }
+  .result-sub { margin: 0 0 0.85rem; color: var(--ink-muted); font-size: 0.92rem; }
+
+  .result-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    font-size: 0.88rem;
+  }
+  .result-stat strong { font-variant-numeric: tabular-nums; }
+  .stat-ok { color: var(--ok-text); }
+  .stat-err { color: var(--err-text); }
+
+  .chap-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .chap-bar-row {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.6fr) 1.7fr auto;
+    gap: 0.75rem;
+    align-items: center;
+    font-size: 0.84rem;
+  }
+  @media (max-width: 560px) {
+    .chap-bar-row { grid-template-columns: 1fr auto; gap: 0.25rem 0.5rem; }
+    .chap-bar-track { grid-column: 1 / -1; }
+  }
+  .chap-bar-label {
+    line-height: 1.32;
+    font-weight: 500;
+  }
+  .chap-bar-track {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--bg-subtle);
+    overflow: hidden;
+  }
+  .chap-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+    transition: width 0.4s ease;
+  }
+  .chap-bar-num {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  /* Review & Bank List */
+  .review-item {
+    padding: 1rem 1.15rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg-surface);
+    margin-bottom: 0.7rem;
+  }
+  .review-item.status-ok { border-left: 3px solid var(--ok); }
+  .review-item.status-err { border-left: 3px solid var(--err); }
+
+  .review-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .review-q {
+    margin: 0 0 0.65rem;
+    font-weight: 700;
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+
+  .review-opts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+    font-size: 0.89rem;
+  }
+  .rev-opt {
+    padding: 0.45rem 0.7rem;
+    border-radius: 8px;
+    background: var(--bg-subtle);
+    display: flex;
+    gap: 0.55rem;
+    align-items: flex-start;
+  }
+  .rev-opt.is-correct {
+    background: var(--ok-soft);
+    color: var(--ok-text);
+    font-weight: 600;
+  }
+  .rev-opt.is-wrong {
+    background: var(--err-soft);
+    color: var(--err-text);
+    text-decoration: line-through;
+  }
+  .rev-opt-label { font-weight: 700; flex-shrink: 0; }
+
+  .bank-toolbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+  @media (max-width: 600px) {
+    .bank-toolbar { grid-template-columns: 1fr; }
+  }
+
+  .search-input {
+    width: 100%;
+    min-height: 40px;
+    padding: 0.45rem 0.85rem;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--bg-surface);
+    font-size: 0.92rem;
+  }
+
+  .ans-blur {
+    filter: blur(5px);
+    user-select: none;
+    transition: filter 0.15s ease;
+  }
+  .ans-hidden-tip {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+    margin-top: 0.35rem;
+  }
+
+  /* Modal & Toast */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.52);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal {
+    background: var(--bg-surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    max-width: 580px;
+    width: 100%;
+    padding: 1.3rem;
+    box-shadow: var(--shadow-md);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+  .modal p { margin: 0 0 0.8rem; font-size: 0.89rem; color: var(--ink-muted); }
+
+  .share-box {
+    display: flex;
+    gap: 0.45rem;
+    margin-bottom: 0.9rem;
+  }
+  .share-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.45rem 0.65rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-subtle);
+    font-size: 0.82rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .guide-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .guide-list strong { color: var(--ink); }
+
+  .toast {
+    position: fixed;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #0f172a;
+    color: #fff;
+    padding: 0.6rem 1.05rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 200;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    max-width: 90vw;
+    text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Responsive adjustments */
+  @media (max-width: 560px) {
+    .mode-grid { grid-template-columns: 1fr; }
+    .hide-xs { display: none; }
+    .container { padding: 0.9rem 0.75rem 2.5rem; }
+    .card, .q-card { padding: 1rem; }
+    .launch-actions { width: 100%; }
+    .launch-actions .btn-primary { flex: 1; }
+  }
+
+  @media print {
+    .topbar, .bank-toolbar, .source-tabs, .no-print, .modal-backdrop, .toast { display: none !important; }
+    body, body[data-theme="dark"], body[data-theme="light"] {
+      background: #fff !important;
+      color: #000 !important;
+    }
+    .review-item {
+      border: 1px solid #ccc !important;
+      page-break-inside: avoid;
+      background: #fff !important;
+    }
+    .rev-opt { background: #f5f5f5 !important; color: #000 !important; }
+    .rev-opt.is-correct { background: #e6f6ec !important; font-weight: 700 !important; }
+    .container { max-width: 100%; padding: 0; }
+  }
+</style>
+</head>
+<body data-theme="light">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button type="button" class="brand" id="btnHome" aria-label="Về trang chủ">
+      <div class="brand-mark">KN</div>
+      <div class="brand-text">
+        <span class="brand-title">Khởi nghiệp &amp; Văn hóa KD</span>
+        <span class="brand-sub">190 câu hỏi • 10 chương</span>
+      </div>
+    </button>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="btnBank" title="Tra cứu ngân hàng câu hỏi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+        <span class="hide-xs">Ngân hàng</span>
+      </button>
+      <button type="button" class="icon-btn" id="btnShareModal" title="Chia sẻ bộ đề">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        <span class="hide-xs">Chia sẻ</span>
+      </button>
+      <button type="button" class="icon-btn" id="btnTheme" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối">
+        <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg id="iconMoon" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- VIEW 1: SETUP -->
+  <section id="viewSetup">
+    <div class="card hero">
+      <h1>Trắc nghiệm Khởi nghiệp &amp; Văn hóa Kinh doanh</h1>
+      <p>Tổng hợp và chuẩn hóa từ đề cương theo chương (190 câu duy nhất, đã loại câu trùng/thiếu và đối chiếu sai lệch giữa 3 tài liệu). Chọn chế độ để bắt đầu ôn tập ngay.</p>
+      <div class="stats-strip" id="statsStrip">
+        <span>Ngân hàng: <strong>190 câu</strong></span>
+        <span>Lượt hoàn thành: <strong id="statAttempts">0</strong></span>
+        <span>Điểm cao nhất: <strong id="statBest">—</strong></span>
+        <span>Câu sai cần ôn: <strong id="statWrong">0</strong></span>
+        <span>Đã đánh dấu: <strong id="statStarred">0</strong></span>
+      </div>
+    </div>
+
+    <div id="resumeBanner" class="resume-banner hidden">
+      <div class="resume-info">
+        Bạn đang làm dở một bài <strong id="resumeText"></strong>
+      </div>
+      <div class="resume-actions">
+        <button type="button" class="btn btn-sm btn-primary" id="btnResume">Tiếp tục</button>
+        <button type="button" class="btn btn-sm" id="btnDiscardSession">Bỏ qua</button>
+      </div>
+    </div>
+
+    <div class="setup-grid">
+      <!-- Mode selection -->
+      <div class="card">
+        <div class="section-head">
+          <h2 class="section-title">1. Chế độ làm bài</h2>
+        </div>
+        <div class="mode-grid">
+          <button type="button" class="mode-card active" data-mode="practice" id="modePractice">
+            <strong>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Luyện tập
+            </strong>
+            <span>Hiện đáp án đúng ngay sau mỗi câu và kèm lưu ý đối chiếu nếu có.</span>
+          </button>
+          <button type="button" class="mode-card" data-mode="exam" id="modeExam">
+            <strong>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Thi thử
+            </strong>
+            <span>Tính giờ làm bài, chỉ chấm điểm thang 10 và xem đáp án sau khi nộp bài.</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Chapter / Source selection -->
+      <div class="card">
+        <div class="section-head">
+          <h2 class="section-title">2. Chọn nguồn câu hỏi</h2>
+          <div style="display:flex;gap:0.4rem;">
+            <button type="button" class="btn btn-sm btn-ghost" id="btnSelectAllCh">Chọn hết</button>
+            <button type="button" class="btn btn-sm btn-ghost" id="btnClearCh">Bỏ chọn</button>
+          </div>
+        </div>
+
+        <div class="source-tabs" id="sourceTabs">
+          <button type="button" class="chip active" data-source="chapters">Theo chương (<span id="chipAllCount">190</span>)</button>
+          <button type="button" class="chip" data-source="wrong">Câu làm sai (<span id="chipWrongCount">0</span>)</button>
+          <button type="button" class="chip" data-source="starred">Đã đánh dấu (<span id="chipStarCount">0</span>)</button>
+          <button type="button" class="chip" data-source="notes">Câu có lưu ý đối chiếu (<span id="chipNoteCount">5</span>)</button>
+        </div>
+
+        <div class="chapter-grid" id="chapterGrid"></div>
+      </div>
+
+      <!-- Quiz Options -->
+      <div class="card">
+        <div class="section-head">
+          <h2 class="section-title">3. Tùy chỉnh đề</h2>
+        </div>
+
+        <div class="controls-row">
+          <div>
+            <span class="field-label">Số câu hỏi</span>
+            <div class="seg-group" id="countGroup">
+              <button type="button" class="seg-btn" data-count="10">10</button>
+              <button type="button" class="seg-btn" data-count="20">20</button>
+              <button type="button" class="seg-btn active" data-count="40">40</button>
+              <button type="button" class="seg-btn" data-count="60">60</button>
+              <button type="button" class="seg-btn" data-count="0">Tất cả</button>
+            </div>
+          </div>
+
+          <div id="timerFieldWrap">
+            <label class="field-label" for="timerSelect">Giới hạn thời gian (Thi thử)</label>
+            <select id="timerSelect" class="select-input">
+              <option value="0">Không giới hạn</option>
+              <option value="15">15 phút</option>
+              <option value="30" selected>30 phút</option>
+              <option value="45">45 phút</option>
+              <option value="60">60 phút</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="toggles-row">
+          <label class="toggle">
+            <input type="checkbox" id="optShuffleQ" checked />
+            <span>Trộn thứ tự câu hỏi</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="optShuffleO" checked />
+            <span>Trộn đáp án A–D</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="optAutoNext" />
+            <span>Tự chuyển câu sau khi đúng</span>
+          </label>
+        </div>
+
+        <div class="launch-bar">
+          <div class="launch-summary" id="launchSummary">
+            Sẵn sàng: <strong>40</strong> / <strong>190</strong> câu • Chế độ Luyện tập
+          </div>
+          <div class="launch-actions">
+            <button type="button" class="btn" id="btnCopyConfig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy cấu hình
+            </button>
+            <button type="button" class="btn btn-primary btn-lg" id="btnStart">
+              Bắt đầu làm bài
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: QUIZ -->
+  <section id="viewQuiz" class="hidden">
+    <div class="quiz-progress-bar" aria-hidden="true">
+      <div class="quiz-progress-fill" id="quizProgressFill"></div>
+    </div>
+
+    <div class="quiz-meta-bar">
+      <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+        <span class="quiz-counter" id="quizCounter">Câu 1 / 40</span>
+        <span class="q-tag" id="quizModeBadge">Luyện tập</span>
+        <span class="q-tag hidden" id="quizScoreLive">Đúng: 0</span>
+      </div>
+      <div class="quiz-badges">
+        <span class="timer-pill hidden" id="quizTimer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span id="timerText">30:00</span>
+        </span>
+        <button type="button" class="btn btn-sm" id="btnToggleNav">Bảng câu</button>
+        <button type="button" class="btn btn-sm btn-primary" id="btnSubmitQuiz">Nộp bài</button>
+      </div>
+    </div>
+
+    <div class="quiz-layout with-nav" id="quizLayout">
+      <div class="card q-card">
+        <div class="q-tags">
+          <span class="q-tag" id="qChapTag">Chương 1 • #1</span>
+          <button type="button" class="star-btn" id="btnStarQ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span id="starLabel">Đánh dấu</span>
+          </button>
+        </div>
+
+        <h2 class="q-text" id="qText"></h2>
+        <div class="options-list" id="optionsList"></div>
+        <div id="feedbackBox" class="feedback-box hidden"></div>
+        <div id="noteBox" class="note-box hidden"></div>
+
+        <div class="q-nav-footer">
+          <button type="button" class="btn" id="btnPrevQ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            Câu trước
+          </button>
+          <span class="section-meta" id="answeredCountMeta">Đã trả lời: 0/40</span>
+          <button type="button" class="btn btn-primary" id="btnNextQ">
+            Câu tiếp
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <div class="kbd-hint">
+          Phím tắt: <kbd>A</kbd>–<kbd>D</kbd> hoặc <kbd>1</kbd>–<kbd>4</kbd> chọn đáp án • <kbd>←</kbd> / <kbd>→</kbd> chuyển câu • <kbd>S</kbd> đánh dấu sao
+        </div>
+      </div>
+
+      <aside class="card nav-panel" id="navPanel">
+        <div class="section-head" style="margin-bottom:0.6rem;">
+          <h3 class="section-title" style="font-size:0.88rem;">Danh sách câu hỏi</h3>
+          <span class="section-meta" id="navProgress">0/40</span>
+        </div>
+        <div class="nav-grid" id="navGrid"></div>
+        <div class="nav-legend">
+          <span class="legend-dot"><i style="background:var(--accent-soft);border-color:var(--accent);"></i>Đã làm</span>
+          <span class="legend-dot"><i style="background:var(--ok-soft);border-color:var(--ok);"></i>Đúng</span>
+          <span class="legend-dot"><i style="background:var(--err-soft);border-color:var(--err);"></i>Sai</span>
+          <span class="legend-dot"><i style="background:var(--warn);border-color:var(--warn);border-radius:50%;"></i>Đánh dấu</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- VIEW 3: RESULTS -->
+  <section id="viewResult" class="hidden">
+    <div class="card" style="margin-bottom:1rem;">
+      <div class="result-hero">
+        <div class="score-ring">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="var(--bg-subtle)" stroke-width="10"></circle>
+            <circle id="scoreArc" cx="60" cy="60" r="52" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+          </svg>
+          <div class="score-ring-val">
+            <strong id="resScore10">0.0</strong>
+            <span>/ 10 điểm</span>
+          </div>
+        </div>
+        <div>
+          <h2 class="result-title" id="resHeading">Hoàn thành bài làm!</h2>
+          <p class="result-sub" id="resSub"></p>
+          <div class="result-stats">
+            <span class="result-stat stat-ok">Đúng: <strong id="resCorrect">0</strong></span>
+            <span class="result-stat stat-err">Sai: <strong id="resWrong">0</strong></span>
+            <span class="result-stat">Bỏ qua: <strong id="resBlank">0</strong></span>
+            <span class="result-stat">Thời gian: <strong id="resTime">0:00</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;padding-top:1rem;border-top:1px solid var(--line);">
+        <button type="button" class="btn btn-primary" id="btnRetryWrong">Ôn lại câu sai</button>
+        <button type="button" class="btn" id="btnRetake">Làm lại đề mới</button>
+        <button type="button" class="btn" id="btnCopyResult">Copy kết quả</button>
+        <button type="button" class="btn btn-ghost" id="btnResultHome">Về trang chủ</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:1rem;" id="resChapCard">
+      <div class="section-head">
+        <h3 class="section-title">Kết quả theo từng chương</h3>
+      </div>
+      <div class="chap-bars" id="resChapBars"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-head">
+        <h3 class="section-title">Xem lại chi tiết từng câu</h3>
+        <div class="source-tabs" style="margin:0;" id="reviewFilterTabs">
+          <button type="button" class="chip active" data-rf="all">Tất cả</button>
+          <button type="button" class="chip" data-rf="wrong">Sai / Bỏ qua</button>
+          <button type="button" class="chip" data-rf="correct">Đúng</button>
+          <button type="button" class="chip" data-rf="starred">Đã đánh dấu</button>
+        </div>
+      </div>
+      <div id="reviewList"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: QUESTION BANK -->
+  <section id="viewBank" class="hidden">
+    <div class="card" style="margin-bottom:1rem;">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" style="font-size:1.15rem;">Ngân hàng 190 câu hỏi</h2>
+          <span class="section-meta" id="bankCountMeta">Hiển thị 190 / 190 câu</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.45rem;" class="no-print">
+          <button type="button" class="btn btn-sm" id="btnBankToggleAns">Ẩn đáp án</button>
+          <button type="button" class="btn btn-sm" id="btnExportCsv">Xuất CSV</button>
+          <button type="button" class="btn btn-sm" id="btnPrintBank">In / PDF</button>
+          <button type="button" class="btn btn-sm btn-primary" id="btnBankBack">Về trang chủ</button>
+        </div>
+      </div>
+
+      <div class="bank-toolbar no-print">
+        <input type="search" class="search-input" id="bankSearch" placeholder="Tìm nhanh câu hỏi hoặc đáp án (không cần gõ dấu)..." />
+        <select class="select-input" id="bankChapFilter" style="min-width:210px;">
+          <option value="0">Tất cả 10 chương</option>
+        </select>
+      </div>
+
+      <div class="source-tabs no-print" style="margin-bottom:0;" id="bankQuickFilters">
+        <button type="button" class="chip active" data-bf="all">Tất cả</button>
+        <button type="button" class="chip" data-bf="notes">Có lưu ý đối chiếu (5)</button>
+        <button type="button" class="chip" data-bf="wrong">Hay làm sai</button>
+        <button type="button" class="chip" data-bf="starred">Đã đánh dấu</button>
+      </div>
+    </div>
+
+    <div id="bankList"></div>
+  </section>
+
+</main>
+
+<!-- Share Modal -->
+<div id="shareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.4rem;">
+      <h3 id="shareTitle">Chia sẻ quiz cho người khác</h3>
+      <button type="button" class="icon-btn" id="btnCloseShare" aria-label="Đóng">✕</button>
+    </div>
+    <p>File <strong>quiz_khoi_nghiep.html</strong> là ứng dụng độc lập 100% (không cần internet, không cần máy chủ riêng). Bạn có thể chia sẻ theo 2 cách cực nhanh:</p>
+
+    <div class="share-box">
+      <input type="text" id="shareUrlInput" readonly aria-label="Đường dẫn cấu hình đề" />
+      <button type="button" class="btn btn-sm btn-primary" id="btnCopyShareUrl">Copy link</button>
+    </div>
+
+    <ol class="guide-list">
+      <li><strong>Gửi trực tiếp file HTML:</strong> Gửi file <code>quiz_khoi_nghiep.html</code> qua Zalo, Messenger, Email hoặc Google Drive. Người nhận tải về mở bằng trình duyệt điện thoại/máy tính là làm bài được ngay (kể cả offline).</li>
+      <li><strong>Tạo link web công khai miễn phí (10 giây):</strong> Truy cập <strong>app.netlify.com/drop</strong>, <strong>tiiny.host</strong> hoặc tạo repo <strong>GitHub Pages</strong>, kéo-thả đúng 1 file <code>quiz_khoi_nghiep.html</code> lên là có ngay đường link public gửi cả lớp.</li>
+      <li><strong>Tạo đề cố định theo chương:</strong> Sau khi có link public, chỉ cần nối thêm cấu hình phía trên (ví dụ <code>#mode=exam&amp;ch=1,2,3&amp;n=30&amp;t=20</code>) — mọi người mở link sẽ tự động vào đúng bộ đề đó!</li>
+    </ol>
+
+    <div style="display:flex;justify-content:flex-end;margin-top:1.1rem;gap:0.5rem;">
+      <button type="button" class="btn btn-sm" id="btnDownloadCopy">Tải bản sao HTML</button>
+      <button type="button" class="btn btn-sm btn-primary" id="btnShareDone">Xong</button>
+    </div>
+  </div>
+</div>
+
+<!-- Confirm Submit Modal -->
+<div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="modal" style="max-width:400px;">
+    <h3 id="confirmTitle">Nộp bài ngay?</h3>
+    <p id="confirmBody"></p>
+    <div style="display:flex;justify-content:flex-end;gap:0.5rem;margin-top:1rem;">
+      <button type="button" class="btn" id="btnCancelSubmit">Làm tiếp</button>
+      <button type="button" class="btn btn-primary" id="btnConfirmSubmit">Xác nhận nộp</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+window.__QUIZ_DATA__ = {"chapters":[{"num":1,"name":"Những vấn đề cơ bản về khởi nghiệp","count":14},{"num":2,"name":"Ý tưởng khởi nghiệp","count":34},{"num":3,"name":"Mô hình kinh doanh trong khởi nghiệp","count":11},{"num":4,"name":"Gọi vốn khởi nghiệp","count":4},{"num":5,"name":"Văn hóa kinh doanh","count":18},{"num":6,"name":"Đạo đức kinh doanh và trách nhiệm xã hội","count":22},{"num":7,"name":"Văn hóa doanh nghiệp","count":23},{"num":8,"name":"Khởi nghiệp trong nông nghiệp","count":36},{"num":9,"name":"Khởi nghiệp trong lĩnh vực công nghệ sinh học","count":20},{"num":10,"name":"Khởi nghiệp trong lĩnh vực chế biến thực phẩm","count":8}],"questions":[{"id":1,"orig":1,"c":1,"q":"TECHFEST là?","o":["Ngày hội công nghệ","Ngày hội khởi nghiệp đổi mới sáng tạo quốc gia","Ngày hội sáng tạo","Ngày hội đổi mới"],"a":1},{"id":2,"orig":2,"c":1,"q":"Startup Kỳ lân đầu tiên của Việt Nam?","o":["VNPay","Momo","Sky Mavis","VNG"],"a":3},{"id":3,"orig":3,"c":1,"q":"Một ví dụ điển hình của khởi nghiệp đổi mới sáng tạo là:","o":["Mở cửa hàng tạp hóa truyền thống","Mở một nhà hàng theo mô hình có sẵn","Phát triển ứng dụng thanh toán trực tuyến dựa trên công nghệ AI","Kinh doanh trái cây nhập khẩu"],"a":2},{"id":4,"orig":4,"c":1,"q":"Vườn ươm khởi nghiệp là gì?","o":["Tổ chức tài chính chuyên đầu tư lớn","Một công ty đầu tư mạo hiểm","Tổ chức hỗ trợ các startup giai đoạn sớm phát triển ý tưởng, mô hình kinh doanh","Cơ quan cấp phép thành lập doanh nghiệp"],"a":2},{"id":5,"orig":5,"c":1,"q":"Khởi nghiệp là gì?","o":["Là quá trình tạo lập doanh nghiệp để tiến hành hoạt động kinh doanh","Là quá trình tìm việc làm trong các doanh nghiệp lớn.","Là hoạt động học tập và nghiên cứu tại trường đại học.","Là việc tham gia đầu tư vào thị trường chứng khoán."],"a":0},{"id":6,"orig":6,"c":1,"q":"Startup Kỳ lân là:","o":["Startup đổi mới sáng tạo","Startup được định giá từ 1 tỷ USD trở lên","Công ty khởi nghiệp được niêm yết trên sàn chứng khoán","Doanh nghiệp có thời gian hoạt động trên 10 năm"],"a":1},{"id":7,"orig":7,"c":1,"q":"Trong tư duy khởi nghiệp và tự do tài chính, người ta thường hướng tới dịch chuyển từ:","o":["Nhóm I sang S","Nhóm E sang E","Nhóm E và S sang B và I","Nhóm B sang E"],"a":2},{"id":8,"orig":8,"c":1,"q":"Điều nào dưới đây đúng khi nói về khởi nghiệp","o":["Khởi nghiệp là việc một cá nhân tìm kiếm một công việc cụ thể và hoàn thành các yêu cầu của cấp trên","Khởi nghiệp là việc một cá nhân chấp nhận rủi ro để tạo lập một doanh nghiệp mới và tự làm chủ","Tất cả đều đúng","Khởi nghiệp là cá nhân bắt đầu một công việc kinh doanh một mình để nối nghiệp theo yêu cầu của bố mẹ"],"a":1},{"id":9,"orig":9,"c":1,"q":"Kim Tứ Đồ chia nguồn thu nhập của con người thành mấy nhóm chính?","o":["2 nhóm","3 nhóm","4 nhóm","5 nhóm"],"a":2},{"id":10,"orig":10,"c":1,"q":"Điểm đặc trưng của một doanh nghiệp khởi nghiệp đổi mới sáng tạo so với doanh nghiệp truyền thống là gì?","o":["Do nhà nước quản lý và điều hành.","Tập trung vào sự đổi mới, sáng tạo và khả năng tăng trưởng nhanh.","Dựa trên mô hình kinh doanh đã có sẵn và ít thay đổi.","Có quy mô lớn ngay từ đầu."],"a":1},{"id":11,"orig":11,"c":1,"q":"Các chương trình tăng tốc khởi nghiệp thường kéo dài bao lâu?","o":["3–6 tháng","1–2 tuần","2 năm","5 năm"],"a":0},{"id":12,"orig":12,"c":1,"q":"Mục tiêu chính của Techfest là gì?","o":["Đào tạo kỹ năng cho các startup","Kết nối startup với nhà đầu tư, hỗ trợ phát triển hệ sinh thái khởi nghiệp đổi mới sáng tạo","Giao lưu văn hóa giữa các vùng miền","Bán sản phẩm công nghệ cho doanh nghiệp, người tiêu dùng"],"a":1},{"id":13,"orig":13,"c":1,"q":"Khởi nghiệp đổi mới sáng tạo là gì?","o":["Là mô hình khởi nghiệp dựa trên ý tưởng mới, công nghệ mới và mô hình kinh doanh mới có khả năng tăng trưởng nhanh.","Là khởi nghiệp trong ngành công nghiệp truyền thống.","Là khởi nghiệp mà không cần vốn.","Là kinh doanh sản phẩm thủ công."],"a":0},{"id":14,"orig":14,"c":1,"q":"Điểm chung của cả vườn ươm khởi nghiệp và tổ chức tăng tốc khởi nghiệp là:","o":["Tập trung vào doanh nghiệp truyền thống","Cung cấp kỹ năng cho người quản lý","Hỗ trợ startup gọi vốn, cố vấn và phát triển kinh doanh","Không liên quan đến đổi mới sáng tạo"],"a":2},{"id":15,"orig":15,"c":2,"q":"Ý tưởng thường xuất hiện ở đâu?","o":["Trong các chiến lược phát triển kinh tế - xã hội","Trong tư duy con người, đặc biệt là quá trình sáng tạo","Trong quá trình sản xuất","Trong các báo cáo thị trường"],"a":1},{"id":16,"orig":16,"c":2,"q":"Cơ hội kinh doanh là gì?","o":["Một thị trường không có tiềm năng","Một tập hợp thuận lợi của những hoàn cảnh tạo ra nhu cầu cho một sản phẩm/dịch vụ hoặc một ngành kinh doanh mới","Một tình huống bình thường không phát sinh nhu cầu","Một phát minh khoa học không có ứng dụng trong thực tế"],"a":1},{"id":17,"orig":17,"c":2,"q":"Thuyết 'Con nhím' trong khởi nghiệp bao gồm các yếu tố:","o":["Bằng cấp chuyên môn, sở trường, hiệu quả","Kỷ luật, đam mê, sở trường","Sở trường, đam mê, hiệu quả","Kiên trì, đam mê, linh hoạt"],"a":2},{"id":18,"orig":18,"c":2,"q":"Phát minh mới hoặc bắt đầu từ sự cải tiến được xem là gì trong việc hình thành ý tưởng khởi nghiệp?","o":["Một thách thức lớn","Nguồn hình thành ý tưởng kinh doanh","Một yếu tố không quan trọng","Một rủi ro cao"],"a":1},{"id":19,"orig":19,"c":2,"q":"\"Lời phàn nàn của đám đông?\" có thể là gợi ý cho chúng ta điều gì?","o":["Một cơ hội kinh doanh","Một thách thức pháp lý","Một vấn đề về quản lý nhân sự","Một chiến lược marketing hiệu quả"],"a":0},{"id":20,"orig":20,"c":2,"q":"Đặc điểm \"Tính rõ ràng\" của ý tưởng khởi nghiệp có nghĩa là gì?","o":["Ý tưởng phải được mô tả cụ thể và dễ hiểu","Ý tưởng phải dễ thực hiện.","Ý tưởng phải phù hợp với xu hướng thị trường.","Ý tưởng phải có tiềm năng phát triển lớn."],"a":0},{"id":21,"orig":21,"c":2,"q":"Theo bảng đánh giá ý tưởng khởi nghiệp, nếu sản phẩm khởi nghiệp của em hiếm có nhà cung cấp thì ý tưởng của em sẽ được bao nhiêu điểm?","o":["4 điểm","2 điểm","0 điểm","6 điểm"],"a":0},{"id":22,"orig":22,"c":2,"q":"Khi áp dụng Thuyết Con Nhím trong khởi nghiệp, startup nên tập trung vào điều gì?","o":["Tìm điểm giao thoa giữa điều mình đam mê, giỏi nhất và có thể kiếm tiền tốt","Tìm cách giảm chi phí càng nhiều càng tốt","Làm nhiều lĩnh vực cùng lúc để tối đa hóa cơ hội","Làm theo xu hướng thị trường để không bị bỏ lại"],"a":0},{"id":23,"orig":23,"c":2,"q":"Một ý tưởng khởi nghiệp tốt cần mang lại điều gì cho khách hàng và xã hội?","o":["Sự nổi tiếng","Giải pháp giá trị và dịch vụ tốt hơn","Sản phẩm rẻ nhất","Lợi nhuận tối đa"],"a":1},{"id":24,"orig":24,"c":2,"q":"Việc xác định \"Xu hướng mới nào đang diễn ra?\" có thể giúp gì trong việc xây dựng ý tưởng khởi nghiệp?","o":["Tuyển dụng nhân sự phù hợp.","Nắm bắt được nhu cầu tiềm năng của thị trường.","Xây dựng chiến lược giá hiệu quả.","Đánh giá đối thủ cạnh tranh."],"a":1},{"id":25,"orig":25,"c":2,"q":"Tại sao việc đánh giá \"Tình hình nguồn cung\" lại quan trọng khi hình thành ý tưởng khởi nghiệp và làm thế nào yếu tố này ảnh hưởng đến quyết định kinh doanh?","o":["Để xác định xem nhu cầu đã được đáp ứng chưa và đánh giá khả năng cạnh tranh, ảnh hưởng đến tính khả thi và hiệu quả","Để dự đoán sự thay đổi của giá nguyên vật liệu, ảnh hưởng đến chi phí sản xuất.","Để đảm bảo nguồn cung ổn định trong dài hạn, ảnh hưởng đến quy mô sản xuất.","Để tìm kiếm nhà cung cấp với giá rẻ nhất, ảnh hưởng đến lợi nhuận."],"a":0},{"id":26,"orig":26,"c":2,"q":"Bước đầu tiên trong quy trình tìm kiếm ý tưởng khởi nghiệp là gì?","o":["Sàng lọc ý tưởng","Nghiên cứu thị trường","Hình thành ý tưởng","Xác định đam mê"],"a":2},{"id":27,"orig":27,"c":2,"q":"Theo \"Quy trình tìm kiếm ý tưởng khởi nghiệp\", sau khi hình thành ý tưởng, bước tiếp theo là gì?","o":["Thực hiện ý tưởng","Phát triển kế hoạch kinh doanh","Nghiên cứu thị trường","Sàng lọc ý tưởng"],"a":3},{"id":28,"orig":28,"c":2,"q":"Đặc điểm \"Sáng tạo, Độc đáo và Khác biệt\" của ý tưởng khởi nghiệp có ý nghĩa gì?","o":["Đảm bảo sản phẩm có chất lượng cao.","Tạo ra lợi thế cạnh tranh trên thị trường","Thu hút sự chú ý của đối thủ cạnh tranh","Giảm chi phí sản xuất tối đa"],"a":1},{"id":29,"orig":29,"c":2,"q":"Ý tưởng khởi nghiệp là gì?","o":["Thu hút vốn đầu tư mạo hiểm","Tạo ra lợi nhuận nhanh chóng","Lấp đầy những nhu cầu mới và mang lại giải pháp giá trị, dịch vụ tốt hơn, tạo lợi thế cạnh tranh","Sao chép các mô hình kinh doanh thành công xung quanh"],"a":2},{"id":30,"orig":30,"c":2,"q":"Giai đoạn \"Thử nghiệm (Test)\" trong tư duy thiết kế có vai trò như thế nào trong việc phát triển một ý tưởng khởi nghiệp thành công?","o":["Giúp thu thập phản hồi từ khách hàng thực tế, đánh giá tính khả thi của các giả thuyết và giải pháp, từ đó điều chỉnh và cải thiện ý tưởng","Chủ yếu tập trung vào phản ứng của đối thủ cạnh tranh.","Không quan trọng bằng các bước trước đó như thấu cảm và xác định vấn đề.","Chỉ đơn thuần là bước cuối cùng để tung sản phẩm ra thị trường."],"a":0},{"id":31,"orig":31,"c":2,"q":"Trong bối cảnh \"Tư duy thiết kế\", câu nói của Albert Einstein: \"Nếu chỉ có 1 tiếng để giải cứu thế giới, tôi sẽ dành 55 phút để xác định vấn đề, và chỉ 5 phút để giải quyết vấn đề đó\" nhấn mạnh tầm quan trọng của bước nào và tại sao?","o":["Nhấn mạnh tầm quan trọng của bước \"Xác định vấn đề\" vì việc hiểu rõ vấn đề là then chốt để tìm ra giải pháp đúng đắn","Nhấn mạnh tầm quan trọng của bước \"Thử nghiệm\" vì cần đánh giá kỹ lưỡng hiệu quả của giải pháp.","Nhấn mạnh tầm quan trọng của bước \"Làm mẫu\" vì cần có sản phẩm cụ thể để thử nghiệm.","Nhấn mạnh tầm quan trọng của bước \"Sáng tạo giải pháp\" vì cần nhiều thời gian để nghĩ ra ý tưởng."],"a":0},{"id":32,"orig":32,"c":2,"q":"Ý tưởng khởi nghiệp có thể được hình thành vào lúc nào?","o":["Khi thấy có những vấn đề còn yếu kém trong xã hội","Khi có một xu hướng mới đang diễn ra","Lúc chúng ta gặp khó khăn nào đó trong công việc và cuộc sống","Tất cả câu trả lời trên"],"a":3},{"id":33,"orig":33,"c":2,"q":"Yếu tố nào là quan trọng nhất để một ý tưởng khởi nghiệp có thể chuyển hóa thành một cơ hội kinh doanh thành công và phát triển bền vững?","o":["Nguồn vốn đầu tư dồi dào.","Tính độc đáo và khác biệt của ý tưởng.","Mối quan hệ rộng rãi với các đối tác và nhà cung cấp.","Sự kết hợp giữa một ý tưởng tốt (giải quyết vấn đề, sáng tạo, khả thi), sự hiểu biết sâu sắc về thị trường và khách hàng (nhu cầu, nguồn cung), và sự đam mê, năng lực của người thực hiện để triển khai và thích ứng"],"a":3},{"id":34,"orig":34,"c":2,"q":"Việc \"hiểu và biết rõ về sản phẩm (dịch vụ) - thị trường\" có vai trò gì trong việc đánh giá ý tưởng khởi nghiệp?","o":["Đảm bảo chất lượng sản phẩm hơn hẳn đối thủ cạnh tranh.","Xây dựng mối quan hệ tốt với chính quyền.","Giúp biết được cách định giá bán sản phẩm chính xác của đối thủ cạnh tranh.","Tăng khả năng thành công của ý tưởng và giảm thiểu rủi ro."],"a":3},{"id":35,"orig":35,"c":2,"q":"Tại sao việc đánh giá một cách trung thực và chính xác về khả năng cá nhân lại là yêu cầu đối với ý tưởng khởi nghiệp tốt?","o":["Để đáp ứng các yêu cầu pháp lý.","Để xây dựng đội ngũ mạnh.","Để đảm bảo tính khả thi khi triển khai ý tưởng.","Để thu hút nhà đầu tư."],"a":2},{"id":36,"orig":36,"c":2,"q":"Ý tưởng khởi nghiệp và cơ hội kinh doanh khác nhau như thế nào?","o":["Ý tưởng là khái niệm trừu tượng, cơ hội là tập hợp hoàn cảnh thuận lợi tạo nhu cầu","Chúng là hai khái niệm đồng nhất.","Cơ hội xuất hiện trước ý tưởng.","Ý tưởng là điều kiện cần, cơ hội là điều kiện đủ để kinh doanh thành công."],"a":0},{"id":37,"orig":37,"c":2,"q":"Phân tích mối liên hệ giữa \"Chiến lược phát triển kinh tế - xã hội\" và việc hình thành ý tưởng khởi nghiệp có tiềm năng?","o":["Chiến lược này không ảnh hưởng đến sự hình thành ý tưởng khởi nghiệp.","Ý tưởng phải đi ngược lại chiến lược này để tạo sự đột phá.","Ý tưởng chỉ cần tập trung vào nhu cầu thị trường hiện tại.","Ý tưởng có khả năng thành công cao hơn nếu phù hợp và được chấp nhận bởi chiến lược này"],"a":3},{"id":38,"orig":38,"c":2,"q":"Giai đoạn \"Làm mẫu (Prototype)\" trong tư duy thiết kế nhằm mục đích gì?","o":["Hiện thực hóa ý tưởng ở mức độ cơ bản để thử nghiệm và thu thập phản hồi","Bảo vệ quyền sở hữu trí tuệ cho ý tưởng.","Hoàn thiện sản phẩm cuối cùng.","Chuẩn bị cho việc sản xuất hàng loạt."],"a":0},{"id":39,"orig":39,"c":2,"q":"So sánh phương pháp \"Kinh nghiệm\" và \"Tư duy sáng tạo\" trong việc hình thành ý tưởng khởi nghiệp. Phương pháp nào có khả năng tạo ra những ý tưởng đột phá hơn và tại sao?","o":["Phương pháp kinh nghiệm phù hợp hơn với những thị trường mới lạ.","Cả hai phương pháp đều có khả năng tạo ra ý tưởng đột phá như nhau.","Phương pháp kinh nghiệm vì nó dựa trên những gì đã được chứng minh là hiệu quả.","Phương pháp tư duy sáng tạo có khả năng tạo ra những ý tưởng đột phá hơn vì nó khuyến khích sự tự do và khám phá những điều mới mẻ"],"a":3},{"id":40,"orig":40,"c":2,"q":"Theo bảng đánh giá ý tưởng khởi nghiệp, nếu sản phẩm trong khởi nghiệp của em đang được cung cấp bởi nhiều người thì ý tưởng của em sẽ được bao nhiêu điểm?","o":["4 điểm","6 điểm","0 điểm","2 điểm"],"a":2},{"id":41,"orig":41,"c":2,"q":"Dựa trên bảng đánh giá ý tưởng khởi nghiệp, hãy giải thích tại sao một ý tưởng \"Không có ai cung cấp sản phẩm mà bạn có ý định cung cấp\" lại được đánh giá cao nhất (6 điểm)?","o":["Vì nó cho thấy sự độc đáo và tiềm năng thị trường lớn chưa được khai thác","Vì nó đảm bảo sự thành công của ý tưởng","Vì nó dễ dàng thu hút sự chú ý của nhà đầu tư.","Vì nó không đòi hỏi nhiều kinh nghiệm và kiến thức chuyên môn."],"a":0},{"id":42,"orig":42,"c":2,"q":"\"Liên văn bản\" là một kỹ thuật có thể giúp ích gì khi chúng ta bị “mắc kẹt” trong ý tưởng khởi nghiệp?","o":["Tìm kiếm các nguồn tài liệu tham khảo.","Kết nối các ý tưởng hoặc lĩnh vực khác nhau để tạo ra ý tưởng mới","Phân tích các văn bản pháp luật liên quan.","Viết kế hoạch kinh doanh."],"a":1},{"id":43,"orig":43,"c":2,"q":"Tại sao việc \"hiểu sâu sắc nhu cầu và mong muốn của người dùng\" lại quan trọng trong tư duy thiết kế ý tưởng?","o":["Để sao chép các sản phẩm thành công trên thị trường.","Để tạo ra các giải pháp thiết thực và hiệu quả đáp ứng trúng nhu cầu thực sự của khách hàng.","Để giảm thiểu chi phí nghiên cứu thị trường.","Để tạo ra sản phẩm phức tạp và nhiều tính năng."],"a":1},{"id":44,"orig":44,"c":2,"q":"Đặc điểm của ý tưởng khởi nghiệp là gì?","o":["Sáng tạo, độc đáo và khác biệt; Khả thi; Chưa từng xuất hiện; Giải quyết vấn đề; Tính rõ ràng","Sáng tạo, độc đáo và khác biệt; Khả thi; Có tầm nhìn; Của những người trẻ tuổi","Sáng tạo, độc đáo và khác biệt; Khả thi; Có tầm nhìn; Giải quyết vấn đề","Sáng tạo, độc đáo và khác biệt; Khả thi; Có tầm nhìn; Giải quyết vấn đề; Tính rõ ràng"],"a":3},{"id":45,"orig":45,"c":2,"q":"Một trong những yêu cầu đối với ý tưởng khởi nghiệp TỐT là phải gắn với điều gì của người thực hiện?","o":["Khả năng tài chính phải lớn","Gắn liền với tâm huyết","Mối quan hệ xã hội thật chất lượng","Kinh nghiệm quản lý trong nhiều năm"],"a":1},{"id":46,"orig":46,"c":2,"q":"Mục đích chính của \"Tư duy thiết kế\" trong bối cảnh khởi nghiệp là gì?","o":["Tối ưu hóa lợi nhuận.","Giải quyết vấn đề và khuyến khích sự đổi mới dựa trên mong muốn người tiêu dùng","Mở rộng thị trường nhanh chóng.","Xây dựng quy trình quản lý hiệu quả."],"a":1},{"id":47,"orig":47,"c":2,"q":"Phương pháp nào sau đây giúp hình thành ý tưởng khởi nghiệp?","o":["Phương pháp kinh nghiệm","Phương pháp sử dụng thư viện và internet","Phương pháp tư duy sáng tạo","Tất cả các phương pháp trên"],"a":3},{"id":48,"orig":49,"c":2,"q":"Theo bảng đánh giá ý tưởng khởi nghiệp, nếu sản phẩm khởi nghiệp của chưa được cung cấp bởi một ai cả, thì ý tưởng của em sẽ được bao nhiêu điểm?","o":["2 điểm","0 điểm","4 điểm","6 điểm"],"a":3},{"id":49,"orig":50,"c":3,"q":"Tại sao McDonald's lại tập trung vào việc sở hữu đất tại các vị trí nhà hàng nhượng quyền?","o":["Để giảm cạnh tranh trên thị trường","Để giảm chi phí vận hành","Để tăng doanh thu từ bán sản phẩm","Để kiểm soát giá thuê và tạo dòng tiền ổn định"],"a":3},{"id":50,"orig":51,"c":3,"q":"Đâu là yếu tố quan trọng nhất giúp Mixue phát triển nhanh chóng tại nhiều quốc gia?","o":["Hợp tác với thương hiệu đồ uống nổi tiếng trên Thế giới","Tập trung vào thị trường cao cấp","Chiến dịch quảng cáo lớn trên truyền hình","Giá rẻ và mô hình nhượng quyền dễ tiếp cận"],"a":3},{"id":51,"orig":52,"c":3,"q":"Trung Nguyên sử dụng mô hình nào để mở rộng mạng lưới quán cà phê của mình?","o":["Liên kết với các đối tác quốc tế","Nhượng quyền thương hiệu","Mua bán và sáp nhập","Tự mở cửa hàng mới"],"a":1},{"id":52,"orig":53,"c":3,"q":"Mixue chính thức mở cửa hàng đầu tiên tại Việt Nam vào năm nào?","o":["2020","2022","2018","2016"],"a":2},{"id":53,"orig":54,"c":3,"q":"Ai là người sáng lập ban đầu của McDonald's?","o":["Ray Kroc","Richard và Maurice McDonald","Harry J. Sonneborn","Purdy & Chase"],"a":1},{"id":54,"orig":55,"c":3,"q":"Trong câu chuyện về Starbucks, ban đầu công ty có bao nhiêu quán cà phê vào năm 1987?","o":["1","11","21.000","5"],"a":1},{"id":55,"orig":56,"c":3,"q":"Mixue được thành lập tại quốc gia nào?","o":["Thái Lan","Nhật Bản","Trung Quốc","Hàn Quốc"],"a":2},{"id":56,"orig":57,"c":3,"q":"Tại sao Ray Kroc được coi là nhân vật quan trọng trong sự phát triển của McDonald's?","o":["Ông sáng lập McDonald's","Ông chuyển đổi McDonald's thành công ty bất động sản","Ông phát minh ra Big Mac","Ông phát triển mô hình nhượng quyền và mở rộng toàn cầu"],"a":3},{"id":57,"orig":58,"c":3,"q":"Tại sao MVP lại quan trọng đối với một startup?","o":["Giúp xây dựng thương hiệu mạnh mẽ ngay từ đầu.","Giúp tối ưu hóa quy trình sản xuất.","Giúp thu hút khách hàng dùng thử sớm và xác thực ý tưởng sản phẩm ngay từ đầu chu kỳ phát triển","Giúp thu hút nhiều vốn đầu tư ban đầu."],"a":2},{"id":58,"orig":59,"c":3,"q":"Mixue bắt đầu kinh doanh mô hình nhượng quyền vào năm nào?","o":["2008","2009","2006","2007"],"a":3,"n":"Lưu ý: Bản PDF scan đánh dấu đậm đáp án 2009, tuy nhiên theo đề cương chuẩn và lịch sử chính thức của Mixue, thương hiệu bắt đầu mô hình nhượng quyền từ năm 2007."},{"id":59,"orig":60,"c":3,"q":"McDonald's sử dụng chiến lược nào để trở thành công ty bất động sản lớn thứ 6 thế giới?","o":["Vay vốn ngân hàng để mua đất và cho thuê lại","Tăng cường quảng cáo và giảm chi phí nguyên liệu","Tăng giá sản phẩm bán lẻ","Tập trung vào phát triển sản phẩm mới"],"a":0},{"id":60,"orig":61,"c":4,"q":"\"Nhà đầu tư thiên thần\" (Angel Investor) là:","o":["Một quỹ đầu tư lớn hoạt động đa lĩnh vực","Người đầu tư tiền cá nhân vào startup giai đoạn sớm","Ngân hàng đầu tư chuyên nghiệp","Một tổ chức tài chính lớn"],"a":1},{"id":61,"orig":62,"c":4,"q":"Nhà đầu tư thiên thần thường đầu tư bằng:","o":["Vốn huy động từ các cá nhân, tổ chức khác","Vay ngân hàng rồi tái đầu tư","Vốn công ty","Nguồn vốn cá nhân"],"a":3},{"id":62,"orig":63,"c":4,"q":"Quỹ đầu tư mạo hiểm (Venture Capital) thường đầu tư vào:","o":["Công ty nhà nước","Các startup có tiềm năng tăng trưởng nhanh và rủi ro cao","Chương trình hỗ trợ giáo dục cộng đồng","Doanh nghiệp truyền thống đã ổn định"],"a":1},{"id":63,"orig":64,"c":4,"q":"Quỹ đầu tư mạo hiểm thường đầu tư ở giai đoạn nào?","o":["Giai đoạn rất sớm khi chưa có sản phẩm","Giai đoạn trước khi đóng cửa doanh nghiệp","Giai đoạn startup đã có sản phẩm, khách hàng và tiềm năng tăng trưởng","Giai đoạn bão hoà của doanh nghiệp"],"a":2},{"id":64,"orig":65,"c":5,"q":"Các bộ phận cấu thành nên văn hóa doanh nhân không bao gồm:","o":["Tố chất","Năng lực","Phong cách","Tuổi tác"],"a":3},{"id":65,"orig":66,"c":5,"q":"Triết lý \"Khơi nguồn sáng tạo Việt Nam\" của Trung Nguyên hướng đến đối tượng nào?","o":["Chỉ những người yêu thích cà phê","Các nhà sản xuất cà phê trong nước","Tất cả người tiêu dùng và các doanh nhân, khởi nghiệp","Người tiêu dùng quốc tế"],"a":2},{"id":66,"orig":67,"c":5,"q":"Theo Hồ Chí Minh, văn hóa sinh ra từ đâu?","o":["Nghệ thuật","Nhu cầu sinh tồn và mục đích cuộc sống","Giá trị","Tôn giáo"],"a":1},{"id":67,"orig":68,"c":5,"q":"Nhân tố nào ảnh hưởng đến văn hóa kinh doanh?","o":["Thể chế chính trị","Quá trình toàn cầu hóa","Văn hóa xã hội","Tất cả các đáp án trên"],"a":3},{"id":68,"orig":69,"c":5,"q":"Các hình thức biểu hiện của triết lý kinh doanh:","o":["Bản sứ mệnh của doanh nghiệp","Hệ thống các giá trị của doanh nghiệp","Hệ thống mục tiêu của doanh nghiệp","Tất cả đáp án"],"a":3},{"id":69,"orig":70,"c":5,"q":"Có mấy yếu tố cấu thành văn hóa:","o":["8","7","5","6"],"a":0},{"id":70,"orig":71,"c":5,"q":"Điền vào chỗ trống: \"Văn hóa kinh doanh là toàn bộ các giá trị … do chủ thể kinh doanh sáng tạo và tích lũy qua quá trình hoạt động kinh doanh, trong sự tương tác giữa chủ thể kinh doanh với môi trường kinh doanh\"","o":["hữu hình và vô hình","hiện tại và tương lai","vật chất và tinh thần","tự nhiên và xã hội"],"a":2},{"id":71,"orig":72,"c":5,"q":"\"Những tư tưởng chỉ dẫn cho hoạt động kinh doanh\" được gọi là gì?","o":["Đạo đức kinh doanh","Triết lý kinh doanh","Văn hóa kinh doanh","Văn hóa doanh nghiệp"],"a":1},{"id":72,"orig":73,"c":5,"q":"Đặc trưng của văn hóa kinh doanh không bao gồm:","o":["Tính cộng đồng","Tính tập quán","Tính dân tộc","Tính lạc hậu"],"a":3},{"id":73,"orig":74,"c":5,"q":"Vai trò của văn hóa kinh doanh là gì?","o":["Là công cụ kiểm soát tài chính","Là nguồn lực phát triển kinh doanh","Là hệ thống pháp lý","Là công nghệ sản xuất"],"a":1},{"id":74,"orig":75,"c":5,"q":"Văn hóa kinh doanh Nhật Bản đề cao yếu tố nào?","o":["Cạnh tranh cá nhân","Tự do tuyệt đối","Thẳng thắn trực tiếp","Bổn phận với công việc và tính tập thể"],"a":3},{"id":75,"orig":76,"c":5,"q":"Doanh nhân đóng vai trò gì trong xã hội?","o":["Xây dựng hệ thống quân sự","Tạo ra của cải và việc làm","Kiểm soát nhà nước","Quản lý tài nguyên thiên nhiên"],"a":1},{"id":76,"orig":77,"c":5,"q":"Yếu tố nào không phải là đặc trưng của văn hóa kinh doanh Hoa Kỳ?","o":["Tính tập thể cao","Cạnh tranh","Tự do cá nhân","Thẳng thắn"],"a":0},{"id":77,"orig":78,"c":5,"q":"Văn hóa phương Đông coi \"VĂN\" là gì?","o":["Cái đẹp, cái tốt, cái đúng","Văn học","Văn thơ","Tôn giáo"],"a":0},{"id":78,"orig":79,"c":5,"q":"\"Văn hóa là thích nghi với tự nhiên và giáo giục, đào tạo con người\" là khái niệm văn hóa theo:","o":["Latin","UNESCO","Edward Burnett Tylor","Phương Đông"],"a":0},{"id":79,"orig":80,"c":5,"q":"Trang phục truyền thống thuộc yếu tố nào của văn hóa:","o":["Phong tục, tập quán","Giá trị, thái độ","Tôn giáo, tín ngưỡng","Vật chất"],"a":3},{"id":80,"orig":81,"c":5,"q":"“Triết lý kinh doanh phương châm hành động, là hệ giá trị và mục tiêu của doanh nghiệp chỉ dẫn cho hoạt động kinh doanh” là khái niệm theo phương diện nào?","o":["Theo cách thức hình thành","Theo vai trò","Theo yếu tố cấu thành","Tất cả các đáp án"],"a":2},{"id":81,"orig":82,"c":5,"q":"Chức năng của văn hóa không bao gồm:","o":["Giải trí","Nhận thức","Đánh giá","Giáo dục"],"a":0},{"id":82,"orig":83,"c":6,"q":"Đạo đức trong quan hệ với khách hàng thể hiện","o":["Xâm phạm các vấn đề riêng tư của khách hàng","Marketing lừa gạt, quảng cáo phi đạo đức","Cân đối nhu cầu trước mắt và nhu cầu lâu dài của khách hàng","Đưa sản phẩm không an toàn đến khách hàng"],"a":2},{"id":83,"orig":84,"c":6,"q":"Nghĩa vụ nhân văn trong trách nhiệm xã hội là:","o":["Đóng góp cho cộng đồng và xã hội, nâng cao chất lượng cuộc sống, san sẻ gánh nặng với chính phủ, nâng cao năng lực cán bộ nhân viên, phát triển nhân cách đạo đức cho họ","Tuân thủ đầy đủ quy định của luật pháp, nghĩa vụ cụ thể trong các bộ luật dân sự và hình sự","Thực hiện các tiêu chuẩn, chuẩn mực đảm bảo đối với người lao động, người tiêu dùng, đối tác, chủ sở hữu, cộng đồng","Tất cả các đáp án trên đều đúng"],"a":0},{"id":84,"orig":85,"c":6,"q":"Điều nào sau đây vi phạm đạo đức trong marketing","o":["Truyền thông đúng chuẩn mực","Bảo vệ thông tin khách hàng","Quảng cáo rõ ràng, minh bạch","Quảng cáo thổi phồng sự thật"],"a":3},{"id":85,"orig":86,"c":6,"q":"Đâu không phải là nguyên tắc và chuẩn mực của đạo đức kinh doanh","o":["Gắn lợi ích của doanh nghiệp với lợi ích của khách hàng","Trung thực và tôn trọng con người","Tối đa hoá lợi nhuận cá nhân","Bí mật và trung thành với các trách nhiệm đặc biệt"],"a":2},{"id":86,"orig":87,"c":6,"q":"Bán hàng phi đạo đức là","o":["Lừa gạt khách hàng","Lôi kéo khách hàng","Bán sản phẩm độc hại","Các đáp án trên đều đúng"],"a":3},{"id":87,"orig":88,"c":6,"q":"Trách nhiệm xã hội được xem là","o":["Một hình thức truyền thông","Một chiến lược marketing","Một nghĩa vụ pháp lý","Một cam kết với xã hội"],"a":3},{"id":88,"orig":89,"c":6,"q":"Đạo đức kinh doanh là gì?","o":["Tập hợp các nguyên tắc, chuẩn mực có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh","Luật pháp nhằm, điều chỉnh hành vi doanh nghiệp","Quy tắc bán hàng và chăm sóc khách hàng của doanh nghiệp","Các quy định về tài chính trong doanh nghiệp"],"a":0},{"id":89,"orig":90,"c":6,"q":"Trách nhiệm xã hội của doanh nghiệp bao gồm mấy nghĩa vụ chính","o":["3","6","5","4"],"a":3},{"id":90,"orig":91,"c":6,"q":"Trong kế toán, hành vi được coi là có đạo đức là","o":["Tư lợi cá nhân","Công khai, minh bạch số liệu","Trốn thuế","Ghi hai sổ"],"a":1},{"id":91,"orig":92,"c":6,"q":"Trong quản trị nhân lực, đạo đức không bao gồm:","o":["Đánh giá công bằng","Cư xử văn minh","Phân biệt đối xử","Bảo vệ điều kiện lao động"],"a":2},{"id":92,"orig":93,"c":6,"q":"Nghĩa vụ về kinh tế trong trách nhiệm xã hội bao gồm:","o":["Nghĩa vụ kinh tế đối với chủ đầu tư trong việc bảo toàn và phát triển vốn","Nghĩa vụ kinh tế đối với khách hàng","Nghĩa vụ kinh tế đối với người lao động trong việc phân bổ nguồn lực, giá trị, lợi ích","Tất cả các đáp án trên"],"a":3},{"id":93,"orig":94,"c":6,"q":"Hoài bão, giá trị tinh thần; Cam kết và nghĩa vụ xã hội; Bảo toàn và phát triển tài sản là mong muốn của đối tượng hữu quan nào","o":["Cộng đồng địa phương","Người quản lý","Người lao động","Chủ đầu tư"],"a":3},{"id":94,"orig":95,"c":6,"q":"Đâu là hành vi cạnh tranh không lành mạnh","o":["Sao chép bao bì để gây nhầm lẫn","Quảng cáo đúng sự thật","Hợp tác với đối thủ","Bảo vệ quyền lợi người tiêu dùng"],"a":0},{"id":95,"orig":96,"c":6,"q":"Vai trò của đạo đức kinh doanh không bao gồm","o":["Góp phần điều chỉnh hành vi của các chủ thể kinh doanh và nâng cao chất lượng của doanh nghiệp","Góp phần nâng cao sự cam kết và tận tâm của nhân viên và làm hài lòng khách hàng","Góp phần tạo ra lợi nhuận cho doanh nghiệp và sự vững mạnh của nền kinh tế quốc gia","Góp phần tăng doanh thu nhanh chóng bằng mọi giá"],"a":3},{"id":96,"orig":97,"c":6,"q":"Cộng đồng địa phương mong muốn điều gì?","o":["Nghĩa vụ pháp lý, đạo đức của chủ doanh nghiệp; Trách nhiệm xã hội của doanh nghiệp; Sự bền vững và lành mạnh của môi trường kinh tế - văn hoá - xã hội - tự nhiên","Uy tín, danh tiếng; cơ hội thăng tiến; Quyền lực, địa vị, thu nhập","Xu thế tiêu dùng tương lai; Thông tin và quảng cáo sản phẩm; An toàn, chất lượng và giá cả sản phẩm","Điều kiện lao động; Quyền sở hữu và sử dụng phát minh; Được tôn trọng"],"a":0},{"id":97,"orig":98,"c":6,"q":"Truyền đạt, phổ biến đạo đức kinh doanh thông qua các hình thức nào","o":["Ban hành văn bản, niêm yết công khai để mọi người nắm được","Quy định thành nội quy, quy định, chính sách, điều lệ","Tập huấn, đào tạo, tuyên truyền, vận động, phát động thi đua để mọi người thực hiện","Tất cả các đáp án trên"],"a":3},{"id":98,"orig":99,"c":6,"q":"Xây dựng chương trình đạo đức kinh doanh không bao gồm bước nào sau đây?","o":["Thống nhất quan điểm đạo đức kinh doanh và xác định những chuẩn mực cơ bản cần hướng tới","Lập bản thảo về các chuẩn mực đạo đức kinh doanh, chỉnh sửa và hoàn thiện các chuẩn mực đạo đức kinh doanh","Thiết kế nội dung cơ bản đạo đức kinh doanh, xây dựng các tiêu chuẩn đạo đức, hình thành triết lý đạo đức kinh doanh","Định giá sản phẩm"],"a":3,"n":"Lưu ý: Bản PDF scan tương ứng ghi phương án là \"Hạ giá sản phẩm\" (tương đương về ý nghĩa với \"Định giá sản phẩm\" — không thuộc bước xây dựng chương trình đạo đức kinh doanh)."},{"id":99,"orig":100,"c":6,"q":"Việc sử dụng camera giám sát nhân viên có thể gây:","o":["Tăng tính riêng tư","Lợi ích cho tất cả mọi người","Căng thẳng và không thoải mái","Không ảnh hưởng đến ai"],"a":2},{"id":100,"orig":101,"c":6,"q":"Vấn đề cáo giác, bí mật thương mại; điều kiện, môi trường làm việc; lạm dụng của công, phá hoại ngầm là đạo đức trong:","o":["Đạo đức trong quan hệ với người lao động","Đạo đức trong quan hệ với khách hàng","Đạo đức trong quan hệ của chủ sở hữu với nhà quản lý","Không có đáp án nào đúng"],"a":0},{"id":101,"orig":102,"c":6,"q":"Việc duy trì đạo đức và văn hóa doanh nghiệp có ý nghĩa gì trong bối cảnh kinh doanh hiện nay?","o":["Chỉ ảnh hưởng đến hình ảnh bên ngoài của doanh nghiệp","Tạo dựng uy tín, sự tin cậy và lợi thế cạnh tranh bền vững","Giúp giảm chi phí sản xuất","Tăng tốc độ sản xuất hàng loạt"],"a":1},{"id":102,"orig":103,"c":6,"q":"Phát biểu nào sau đây là không đúng","o":["Nếu đạo đức kinh doanh liên quan đến các nguyên tắc và quy định chỉ đạo những quyết định của cá nhân và tổ chức thì trách nhiệm xã hội quan tâm tới hậu quả của những quyết định của tổ chức tới xã hội","Trách nhiệm xã hội là những nghĩa vụ một doanh nghiệp hay cá nhân phải thực hiện đối với xã hội; Đạo đức kinh doanh bao gồm những quy định và các tiêu chuẩn chỉ đạo hành vi trong giới kinh doanh","Trách nhiệm xã hội được xem như một cam kết với xã hội, trong khi đạo đức kinh doanh lại bao gồm các quy định rõ ràng về các phẩm chất đạo đức của tổ chức kinh doanh","Nếu đạo đức kinh doanh thể hiện những mong muốn, kỳ vọng xuất phát từ bên ngoài thì trách nhiệm xã hội thể hiện những mong muốn, kỳ vọng xuất phát từ bên trong."],"a":3},{"id":103,"orig":104,"c":6,"q":"Nghĩa vụ pháp lý trong trách nhiệm xã hội không bao gồm yếu tố nào sau đây","o":["Bảo vệ môi trường","Bảo vệ người tiêu dùng","Điều tiết cạnh tranh","Đóng góp từ thiện"],"a":3},{"id":104,"orig":106,"c":7,"q":"Trong một tổ chức, các giá trị được tuyên bố thường được thể hiện qua:","o":["Các khẩu hiệu, tuyên ngôn, sứ mệnh và tầm nhìn","Các thiết kế kiến trúc của văn phòng","Các niềm tin vô thức của nhân viên","Các sản phẩm và dịch vụ của doanh nghiệp"],"a":0},{"id":105,"orig":107,"c":7,"q":"Một ví dụ về xây dựng văn hóa doanh nghiệp mạnh là:","o":["Doanh nghiệp tập trung vào lợi nhuận ngắn hạn mà bỏ qua giá trị cốt lõi","Doanh nghiệp không đặt ra mục tiêu cụ thể cho sự phát triển","Doanh nghiệp chỉ chấp nhận sự tuân lệnh tuyệt đối mà không cho phép đóng góp ý kiến","Doanh nghiệp luôn khuyến khích nhân viên phản biện và đề xuất sáng kiến cải tiến"],"a":3},{"id":106,"orig":108,"c":7,"q":"Trong triết lý kinh doanh của Vinamilk, yếu tố nào được coi là \"người bạn đồng hành\"?","o":["Chất lượng và sáng tạo","Giá cả cạnh tranh","Mở rộng thị trường nhanh chóng","Quảng cáo đại chúng"],"a":0},{"id":107,"orig":109,"c":7,"q":"Tại sao cấp độ 2 trong văn hóa doanh nghiệp lại quan trọng?","o":["Nó quyết định mức lương của nhân viên","Nó thay đổi nhanh hơn so với cấp độ 1","Nó giúp công ty tạo ra sản phẩm chất lượng hơn","Nó giúp nhân viên dễ dàng nhận biết giá trị và định hướng của công ty"],"a":3},{"id":108,"orig":110,"c":7,"q":"Triết lý doanh nghiệp là một phần quan trọng của cấp độ 2 vì:","o":["Nó là một tuyên bố chính thức nhưng không quan trọng đối với hoạt động thực tế","Nó chủ yếu được sử dụng trong các hoạt động tiếp thị bên ngoài","Nó giúp xác định các giá trị nền tảng và hướng dẫn hành vi trong doanh nghiệp","Nó chỉ ảnh hưởng đến ban lãnh đạo, không tác động đến nhân viên"],"a":2},{"id":109,"orig":111,"c":7,"q":"Hệ thống giá trị văn hóa doanh nghiệp bao gồm","o":["Không có đáp án nào trên","Văn hóa tín ngưỡng, tôn giáo","Văn hóa truyền thống","Văn hóa hữu hình và văn hóa vô hình"],"a":3},{"id":110,"orig":112,"c":7,"q":"Đâu là đặc điểm quan trọng nhất của các giá trị được tán thành (cấp độ 2) trong doanh nghiệp?","o":["Được tuyên bố công khai và có thể nhìn thấy dễ dàng","Luôn phản ánh văn hóa thực sự của doanh nghiệp","Hoàn toàn nhất quán với thực tế hoạt động","Không chịu ảnh hưởng bởi ban lãnh đạo"],"a":0},{"id":111,"orig":113,"c":7,"q":"Tại một công ty, khi một nhân viên hành động theo các giá trị mà tổ chức đề ra mà không cần sự giám sát chặt chẽ từ cấp trên. Điều này thể hiện điều gì về văn hóa doanh nghiệp?","o":["Nhân viên đang bị ép buộc tuân theo quy định","Văn hóa doanh nghiệp chưa được định hình rõ ràng","Văn hóa doanh nghiệp đã phát triển đến cấp độ 3","Văn hóa doanh nghiệp còn yếu, cần cải thiện"],"a":2},{"id":112,"orig":114,"c":7,"q":"Công ty A có triết lý \"Luôn đổi mới để phát triển\" nhưng lại có quy trình phê duyệt ý tưởng rất chậm chạp và phức tạp. Điều này có thể dẫn đến hậu quả nào?","o":["Công ty sẽ có văn hóa đổi mới mạnh mẽ","Các giá trị cốt lõi của công ty sẽ không bị ảnh hưởng","Nhân viên sẽ dần mất niềm tin vào giá trị được tuyên bố","Nhân viên sẽ tích cực đổi mới để phù hợp với triết lý công ty"],"a":2},{"id":113,"orig":116,"c":7,"q":"Yếu tố nào sau đây KHÔNG phải là ví dụ của cấp độ 2 trong văn hóa doanh nghiệp?","o":["Một hệ thống niềm tin vô thức mà nhân viên mặc nhiên tuân theo","Quy tắc \"Luôn minh bạch và trung thực trong mọi giao dịch\"","Cách bố trí không gian làm việc mở để khuyến khích sáng tạo","\"Khách hàng là trên hết\" - tuyên bố giá trị của công ty"],"a":0},{"id":114,"orig":117,"c":7,"q":"Điểm khác biệt lớn nhất giữa cấp độ 2 (giá trị được tán thành) và cấp độ 3 (giá trị nền tảng, giả định ngầm) trong văn hóa doanh nghiệp là gì?","o":["Cấp độ 3 là những giá trị được ban lãnh đạo đặt ra, còn cấp độ 2 thì không","Cấp độ 2 tập trung vào khách hàng, còn cấp độ 3 tập trung vào lợi nhuận","Cấp độ 2 có thể dễ dàng thay đổi theo thời gian, còn cấp độ 3 thì không","Cấp độ 2 chỉ là những tuyên bố công khai, trong khi cấp độ 3 đã thấm sâu vào nhận thức và hành vi của nhân viên"],"a":3},{"id":115,"orig":118,"c":7,"q":"Theo Trung Nguyên, giá trị cốt lõi nào sau đây không phải là một phần của văn hóa doanh nghiệp?","o":["Tối đa hóa lợi nhuận trong ngắn hạn","Khơi nguồn sáng tạo","Lấy hiệu quả làm nền tảng","Góp phần xây dựng cộng đồng"],"a":0},{"id":116,"orig":119,"c":7,"q":"Sứ mệnh của doanh nghiệp là gì?","o":["Tuyên bố lý do tồn tại của doanh nghiệp","Chỉ ra vị thế của doanh nghiệp trong tương lai","Chỉ ra kế hoạch của doanh nghiệp","Tất cả các đáp án"],"a":0},{"id":117,"orig":120,"c":7,"q":"Yếu tố nào sau đây không thuộc về văn hóa doanh nghiệp?","o":["Giá trị cốt lõi","Phong cách lãnh đạo","Quy trình sản xuất","Nghi thức và biểu tượng"],"a":2},{"id":118,"orig":121,"c":7,"q":"Mức độ 2 của văn hóa doanh nghiệp (theo mô hình của Edgar Schein) bao gồm yếu tố nào sau đây?","o":["Các nghi lễ, biểu tượng, câu chuyện trong doanh nghiệp","Các giá trị cốt lõi và triết lý doanh nghiệp","Quy trình làm việc và các chính sách nội bộ","Những niềm tin vô thức của nhân viên"],"a":1},{"id":119,"orig":122,"c":7,"q":"Doanh nghiệp cần làm gì để đảm bảo các giá trị được tuyên bố (cấp độ 2) trở thành văn hóa thực sự trong tổ chức?","o":["Áp dụng các giá trị này vào chính sách, quy trình làm việc, hành vi thực tế của nhân viên","Chỉ cần ban lãnh đạo thể hiện cam kết với các giá trị này","Để nhân viên tự nhận thức và hành động theo các giá trị mà không có hướng dẫn","Đưa các giá trị này vào tài liệu nội bộ mà không cần thực thi"],"a":0},{"id":120,"orig":123,"c":7,"q":"Cấp độ 3 trong văn hóa doanh nghiệp đại diện cho điều gì?","o":["Các quy tắc và quy trình làm việc.","Những giả định ngầm định, niềm tin và giá trị cốt lõi","Những biểu hiện hữu hình như trang phục và kiến trúc.","Những giá trị được tuyên bố công khai."],"a":1},{"id":121,"orig":124,"c":7,"q":"Làm thế nào để doanh nghiệp có thể đảm bảo rằng các giá trị tuyên bố (cấp độ 2) thực sự được thực hiện?","o":["Thiết lập các chính sách và quy trình rõ ràng để thực hiện các giá trị cốt lõi","Lãnh đạo phải làm gương trong việc áp dụng các giá trị đó","Đưa giá trị cốt lõi vào đánh giá hiệu suất và văn hóa làm việc hàng ngày","Tất cả các đáp án đều đúng"],"a":3},{"id":122,"orig":125,"c":7,"q":"Văn hóa doanh nghiệp của FPT thường gắn liền với đặc điểm nào sau đây?","o":["Hạn chế giao tiếp giữa các phòng ban","Tinh thần sáng tạo, phá cách và môi trường trẻ trung","Ưu tiên lợi nhuận ngắn hạn hơn phát triển bền vững","Tuân thủ nghiêm ngặt hệ thống cấp bậc truyền thống"],"a":1},{"id":123,"orig":126,"c":7,"q":"Văn hóa kinh doanh của Trung Nguyên chủ yếu xây dựng trên nền tảng nào?","o":["Lợi nhuận và sự phát triển nhanh chóng","Tiết kiệm chi phí và tối ưu hóa quy trình sản xuất","Mở rộng thị trường quốc tế mà không chú trọng đến giá trị cốt lõi","Tinh thần sáng tạo và khát vọng vươn tầm quốc tế"],"a":3},{"id":124,"orig":127,"c":7,"q":"Văn hóa doanh nghiệp tốt có tác động trực tiếp đến:","o":["Vị trí địa lý của doanh nghiệp","Sự gắn kết, động lực và sáng tạo của nhân viên","Lợi nhuận tài chính ngắn hạn","Quy mô nhà máy và trang thiết bị"],"a":1},{"id":125,"orig":128,"c":7,"q":"Đặc điểm nào sau đây KHÔNG thuộc về văn hóa doanh nghiệp thờ ơ (apathetic culture)?","o":["Tập trung cao độ vào kết quả công việc","Nhân viên cảm thấy không được coi trọng","Môi trường làm việc lạnh nhạt và thiếu động lực","Thiếu sự quan tâm đến nhân viên"],"a":0},{"id":126,"orig":129,"c":7,"q":"Cấp độ 2 trong văn hóa doanh nghiệp có đặc điểm gì so với cấp độ 1 và cấp độ 3?","o":["Khó thay đổi nhất trong ba cấp độ","Dễ thay đổi hơn cả cấp độ 1 và cấp độ 3","Dễ thay đổi hơn cấp độ 3 nhưng khó thay đổi hơn cấp độ 1","Không ảnh hưởng nhiều đến hành vi nhân viên"],"a":2},{"id":127,"orig":130,"c":8,"q":"Những công ty Agri-FinTech đang cung cấp dịch vụ gì cho nông dân?","o":["Dịch vụ hàng không","Dịch vụ giáo dục","Dịch vụ y tế","Dịch vụ công nghệ trong lĩnh vực tín dụng, bảo hiểm và tài chính"],"a":3},{"id":128,"orig":131,"c":8,"q":"Bạn cho biết đâu là thuận lợi nổi bật khi khởi nghiệp trong lĩnh vực nông nghiệp ở Việt Nam","o":["Sự đầu tư đồng bộ trong phát triển hạ tầng giao thông","Nguồn nhân lực chất lượng cao tại nông thôn","Chính sách hỗ trợ từ các nhà nước và các tổ chức Quốc tế","Nhu cầu thị trường trong nước và xuất khẩu ngày càng tăng"],"a":3},{"id":129,"orig":132,"c":8,"q":"HTX Sapa Secrets được thành lập nhằm mục đích gì?","o":["Phát triển các sản phẩm từ tía tô để xuất khẩu sang các nước","Sản xuất và phát triển các sản phẩm mỹ phẩm hữu cơ từ tía tô, tạo việc làm và thu nhập ổn định cho cộng đồng phụ nữ bản địa","Tạo ra các sản phẩm mới từ tía tô để bán trong các chợ truyền thống","Tăng cường sản xuất các loại thuốc từ cây tía tô để bán cho các công ty dược phẩm"],"a":1},{"id":130,"orig":133,"c":8,"q":"Mô hình khởi nghiệp nông nghiệp với quản lý số không đáp ứng được yêu cầu nào dưới đây?","o":["Mở rộng hệ sinh thái trong nước","Hỗ trợ kết nối, trao đổi trực tiếp và đảm bảo tính liên tục","Truy xuất nguồn gốc","Sáng tạo trong phát huy truyền thống nghệ thuật địa phương"],"a":3},{"id":131,"orig":134,"c":8,"q":"Số lượng hợp tác xã kiểu mới của cả nước tính đến hết năm 2022 đạt được số lượng là bao nhiêu?","o":["< 20.000 HTX","< 40.000 HTX","< 50.000 HTX","< 30.000 HTX"],"a":3,"n":"Lưu ý: Bản PDF scan đánh dấu đậm < 40.000 HTX, trong khi đề cương chuẩn theo chương ghi đáp án là < 30.000 HTX."},{"id":132,"orig":135,"c":8,"q":"Phân khúc khách hàng của cửa hàng thực phẩm Bác Tôm chủ yếu là những ai?","o":["Tất cả các đối tượng khách hàng","Người tiêu dùng không quan tâm đến sản phẩm hữu cơ","Người tiêu dùng có thu nhập cao, có nhận thức về sức khỏe và môi trường","Người tiêu dùng có thu nhập thấp, ít quan tâm đến sức khỏe"],"a":2},{"id":133,"orig":136,"c":8,"q":"Bạn hãy cho biết mô hình sản xuất nông nghiệp hữu cơ yêu cầu sử dụng những nguồn vật liệu đầu vào nào sau đây?","o":["Giống biến đổi gen","Không sử dụng các nguồn vật liệu trên","Hoá chất bảo vệ thực vật","Chất kích thích tăng trưởng"],"a":1},{"id":134,"orig":137,"c":8,"q":"Một mô hình khởi nghiệp nông nghiệp có thể hạn chế rủi ro thị trường hiệu quả bằng cách nào?","o":["Tăng cường nhập khẩu nguyên liệu chất lượng","Xây dựng chuỗi giá trị khép kín và thương hiệu riêng","Phụ thuộc vào thương lái","Tăng cường trồng xen canh không theo kế hoạch"],"a":1},{"id":135,"orig":138,"c":8,"q":"Ngành chăn nuôi Việt Nam đã có những bước chuyển đổi nào?","o":["Hạn chế chế biến sâu","Hướng tới chăn nuôi thả đồi","Từ số lượng sang chất lượng","Từ quy mô nông hộ sang chăn nuôi trang trại theo quy mô công nghiệp quy mô lớn"],"a":3},{"id":136,"orig":139,"c":8,"q":"Xu hướng nào dưới đây không phải là xu hướng khởi nghiệp chính trong nông nghiệp?","o":["Số hóa chuỗi cung ứng trong nông nghiệp","Xuất khẩu các sản phẩm nông sản dạng thô, chất lượng không cao","Dịch vụ Agri-Fintech","AI và IoT trong nông nghiệp"],"a":1},{"id":137,"orig":140,"c":8,"q":"Một trong những ứng dụng phổ biến của AI và IoT trong nông nghiệp?","o":["Xây dựng cơ sở hạ tầng","Tổ chức sự kiện","Bán sản phẩm nông nghiệp tại chợ truyền thống","Giám sát và quản lý cây trồng, vật nuôi"],"a":3},{"id":138,"orig":141,"c":8,"q":"Khu vực nông thôn thường gặp thách thức nào liên quan đến phát triển khởi nghiệp trong công nghệ nông nghiệp?","o":["Thiếu nước","Kết nối và phân chia kỹ thuật số","Hao tốn chi phí","Thiếu giống cây trồng, vật nuôi"],"a":1},{"id":139,"orig":142,"c":8,"q":"Lý do công ty Thảo An Khang lựa chọn phát triển trà từ cây xạ đen là gì?","o":["Cây xạ đen có giá trị kinh tế thấp và dễ trồng","Thị trường trà xạ đen đã bão hòa, không có nhiều tiềm năng","Cây xạ đen có nhiều lợi ích sức khỏe như hỗ trợ gan, giảm mỡ gan, thanh lọc cơ thể và ngăn ngừa tế bào ung thư","Cây xạ đen chỉ được trồng tại các vùng đất không có điều kiện tự nhiên tốt"],"a":2},{"id":140,"orig":143,"c":8,"q":"Đặc trưng của nền nông nghiệp Việt Nam?","o":["Nền nông nghiệp có hiệu quả cao và giá trị gia tăng của nông sản cao","Mô hình sản xuất nông hộ chậm được đổi mới","Các sản phẩm nông nghiệp có khả năng cạnh tranh cao","Phát triển các dịch vụ hỗ trợ nông nghiệp"],"a":1},{"id":141,"orig":144,"c":8,"q":"Việc nghiên cứu và áp dụng KHCN trong chế biến thuỷ sản có những ưu điểm gì?","o":["Vệ sinh an toàn thực phẩm không đảm bảo","Không đáp ứng được tiêu chuẩn quốc tế, mất lợi thế cạnh tranh","Chất lượng sản phẩm không đồng đều","Chuyển từ xuất khẩu nguyên liệu, sản phẩm thô, sơ chế sang sản phẩm có hàm lượng công nghệ chế biến cao"],"a":3},{"id":142,"orig":145,"c":8,"q":"Công ty Thảo An Khang đã đưa sản phẩm trà xạ đen đến tay người tiêu dùng thông qua các kênh phân phối nào?","o":["Chỉ phân phối qua các cửa hàng dược phẩm","Tham gia các hội chợ, kết nối giao thương và bán qua các sàn thương mại điện tử như Tiki, Shopee, Lazada","Chỉ phân phối sản phẩm qua các cửa hàng truyền thống","Bán sản phẩm trực tiếp cho các bệnh viện và phòng khám"],"a":1},{"id":143,"orig":146,"c":8,"q":"Có bao nhiêu kiểu mô hình hợp tác xã kiểu mới thành công hiện nay?","o":["4 mô hình","5 mô hình","7 mô hình","6 mô hình"],"a":1},{"id":144,"orig":147,"c":8,"q":"Chị Trần Anh Xuân đã chọn cây tía tô làm sản phẩm khởi nghiệp vì lý do gì?","o":["Cây tía tô có thể trồng nhanh và dễ dàng","Nhu cầu sản phẩm tía tô cao sau đại dịch Covid-19, với các lợi ích sức khỏe như giảm triệu chứng cảm cúm và hỗ trợ miễn dịch","Cây tía tô có thể được xuất khẩu sang các thị trường quốc tế","Cây tía tô có giá trị kinh tế thấp nhưng dễ sản xuất"],"a":1},{"id":145,"orig":148,"c":8,"q":"Việt Nam hiện đang đứng thứ mấy trong khu vực châu Á về sản lượng gỗ rừng trồng xuất khẩu?","o":["Thứ 4","Thứ 3","Thứ 1","Thứ 2"],"a":3},{"id":146,"orig":149,"c":8,"q":"Điều gì là thách thức lớn của các nền tảng số trong nông nghiệp khi thu thập dữ liệu?","o":["Tạo ra nhiều báo cáo","Đào tạo nhân viên","Tăng tỷ lệ tiêu thụ","Quyền riêng tư và bảo mật dữ liệu"],"a":3},{"id":147,"orig":150,"c":8,"q":"Bác Tôm đã chọn kênh phân phối nào để đưa sản phẩm rau hữu cơ đến tay người tiêu dùng?","o":["Bán qua các siêu thị lớn như AEON","Bán qua chợ dân sinh truyền thống","Bán qua các cửa hàng nhỏ lẻ ngoài chợ","Bán qua chuỗi cửa hàng thực phẩm an toàn và online (website, mạng xã hội)"],"a":3},{"id":148,"orig":151,"c":8,"q":"Vùng nào là vùng có số lượng hợp tác xã nhiều nhất cả nước tính đến năm 2022?","o":["Vùng Trung du và miền núi phía Bắc","Vùng Tây Nguyên","Vùng Đồng bằng sông Hồng","Vùng Đồng bằng Sông cửu Long"],"a":0,"n":"Lưu ý: Bản PDF scan đánh dấu đậm Đồng bằng sông Cửu Long, tuy nhiên theo đề cương chuẩn và thống kê chính thức, Trung du và miền núi phía Bắc là vùng có số lượng HTX nhiều nhất cả nước."},{"id":149,"orig":152,"c":8,"q":"Dòng doanh thu chính của Bác Tôm đến từ đâu?","o":["Doanh thu từ dịch vụ du lịch organic farm","Doanh thu từ quảng cáo trên mạng xã hội","Doanh thu từ phí nhượng quyền kinh doanh","Doanh thu từ bán rau hữu cơ cho khách hàng"],"a":3},{"id":150,"orig":153,"c":8,"q":"Những công nghệ nuôi trồng thuỷ sản tiên tiến nào đã được ứng dụng tại Việt Nam?","o":["Nuôi cá rô phi đơn tính trong ao đất không lót bạt, không xử lý nước","Nuôi tôm nước lợ sử dụng kháng sinh","Hệ thống nuôi tuần hoàn RAS","Tất cả các ý trên"],"a":2},{"id":151,"orig":154,"c":8,"q":"Việt Nam có những tiềm năng gì để phát triển thuỷ sản?","o":["Có 15 vịnh, đầm phá được che chắn tốt, là nơi neo động tàu thuyền và tránh trú bão","Có bờ biển dài, hệ thống sông ngòi dày đặc, đa dạng về loài và sinh cảnh","Người dân có kinh nghiệm đánh bắt và nuôi trồng thuỷ sản","Tất cả các ý trên"],"a":3},{"id":152,"orig":155,"c":8,"q":"Nguồn lực chính giúp Bác Tôm thành công trong kinh doanh rau hữu cơ là gì?","o":["Các chiến lược marketing truyền thống","Vốn đầu tư từ các đối tác nước ngoài","Kỹ thuật canh tác và quản lý sản xuất rau hữu cơ","Nguồn nhân lực và hệ thống chuỗi cửa hàng"],"a":3},{"id":153,"orig":156,"c":8,"q":"Ngành lâm nghiệp đóng vai trò gì trong chiến lược kinh tế xanh của Việt Nam?","o":["Thay thế toàn bộ ngành công nghiệp","Là một trụ cột trong phát triển bền vững, giảm phát thải khí nhà kính","Là ngành trung lập, không tác động đến môi trường","Là ngành sản xuất quan trọng nhất thúc đẩy nông nghiệp phát triển"],"a":1},{"id":154,"orig":157,"c":8,"q":"Ngành lâm nghiệp hiện đóng góp khoảng bao nhiêu phần trăm vào GDP ngành nông – lâm – ngư nghiệp","o":["5-6%","3-4%","10-15%","Dưới 1%"],"a":0},{"id":155,"orig":158,"c":8,"q":"Mô hình nào sau đây không phải mô hình khởi nghiệp Nông nghiệp nổi bật","o":["Nông nghiệp kết hợp triển khai dự án vay vốn","Nông nghiệp Công nghệ cao","Nông nghiệp kết hợp du lịch","Nông nghiệp hữu cơ"],"a":0},{"id":156,"orig":159,"c":8,"q":"Ngành chăn nuôi có những tiềm năng nào để phát triển trong tương lai?","o":["Dân số đông và thu hút được lượng khách du lịch đến Việt Nam lớn","Năng lực sản xuất, chăn nuôi thuộc nhóm đứng đầu của thế giới","Nhu cầu thức ăn chăn nuôi công nghiệp lớn","Tất cả các ý trên"],"a":3},{"id":157,"orig":160,"c":8,"q":"Bạn cho biết khởi nghiệp nông nghiệp có tầm quan trọng như thế nào?","o":["Tập trung phát triển nền nông nghiệp thâm canh, tăng đầu tư phân bón, thuốc bảo vệ thực vật, chất kích thích sinh trưởng","Tất cả các ý trên","Tăng sự phụ thuộc vào một số ngành truyền thống","Thúc đẩy đổi mới sáng tạo"],"a":3},{"id":158,"orig":161,"c":8,"q":"Bạn cho biết vai trò của lĩnh vực trồng trọt?","o":["Là động lực chính cho tăng trưởng của Nông nghiệp Việt Nam","Đảm bảo an ninh lương thực, tạo việc làm, nâng cao thu nhập của người lao động, xoá đói giảm nghèo","Thúc đẩy các ngành công nghiệp nhẹ phát triển","Tất cả các ý trên"],"a":3},{"id":159,"orig":162,"c":8,"q":"Mô hình hợp tác xã nào dưới đây phù hợp với hình thức \"mỗi xã một sản phẩm\"?","o":["Phát triển Nông nghiệp tuần hoàn","Phát triển sản phẩm OCOP","Liên kết chuỗi sản phẩm","Thích ứng với biến đổi khí hậu, giảm phát thải"],"a":1},{"id":160,"orig":163,"c":8,"q":"Bạn hãy cho biết các lĩnh vực trong sản xuất nông nghiệp?","o":["Thuỷ sản, lâm nghiệp","Chăn nuôi","Trồng trọt","Cả 3 đáp án trên"],"a":3},{"id":161,"orig":164,"c":8,"q":"Số lượng hợp tác xã trong lĩnh vực Nông nghiệp chiếm tỉ lệ bao nhiêu hiện nay?","o":["Trên 50 %","20 – 30 %","40 – 50 %","30 – 40%"],"a":0},{"id":162,"orig":165,"c":8,"q":"Chuyển đổi số của hộ nông dân gặp phải khó khăn lớn nhất là gì?","o":["Gặp khó khăn trong mở rộng ngành nghề kinh doanh","Gặp khó khăn về tiếp cận thông tin","Gặp khó khăn trong kĩ thuật sản xuất","Gặp khó khăn về chính sách hỗ trợ phát triển"],"a":1},{"id":163,"orig":166,"c":9,"q":"Sản phẩm chính của mô hình khởi nghiệp sản phẩm nấm ăn, nấm dược liệu là gì?","o":["Thiết bị nuôi trồng nấm.","Sản phẩm các loại nấm.","Quy trình sản xuất nấm.","Vật tư, nguyên liệu trồng nấm."],"a":1},{"id":164,"orig":167,"c":9,"q":"Sản phẩm chính của mô hình khởi nghiệp sản xuất cây giống hoa bằng công nghệ nuôi cấy mô tế bào thực vật là gì?","o":["Hoạt chất thứ cấp.","Kỹ thuật trồng hoa.","Thiết bị trồng hoa.","Cây giống hoa."],"a":3},{"id":165,"orig":168,"c":9,"q":"Khu vực nào sau đây có thị phần khởi nghiệp trong lĩnh vực công nghệ sinh học cao nhất?","o":["Châu Á.","Châu Mĩ La Tinh.","Bắc Mỹ.","Châu Âu."],"a":2},{"id":166,"orig":169,"c":9,"q":"Loại nấm nào sau đây là nấm dược liệu?","o":["Nấm linh chi.","Nấm rơm.","Nấm mỡ.","Nấm sò."],"a":0},{"id":167,"orig":170,"c":9,"q":"Đặc trưng nào sau đây KHÔNG phải là một trong các đặc trưng của khởi nghiệp trong lĩnh vực Công nghệ sinh học?","o":["Tác động xã hội lớn.","Quy định pháp lí nghiêm ngặt.","Lợi nhuận thấp, rủi ro thấp.","Yêu cầu đội ngũ chuyên môn cao."],"a":2},{"id":168,"orig":171,"c":9,"q":"Khởi nghiệp trong lĩnh vực Công nghệ sinh học, việc đổi mới và sáng tạo liên tục sẽ mang lại lợi ích nào sau đây?","o":["Tăng vốn đầu tư.","Tăng nhu cầu của thị trường.","Tăng cơ hội việc làm.","Tăng giá trị sản phẩm."],"a":3},{"id":169,"orig":172,"c":9,"q":"Sử dụng công nghệ chỉnh sửa gen để tạo ra cà phê không chứa caffein là xu hướng khởi nghiệp trong lĩnh vực nào sau đây?","o":["Công nghệ sinh học.","Chăn nuôi thú y.","Công nghệ thực phẩm.","Nông học."],"a":0},{"id":170,"orig":173,"c":9,"q":"Tại sao khởi nghiệp công nghệ sinh học cần phải tuân thủ các yêu cầu pháp lý nghiêm ngặt?","o":["Để tăng cường hoạt động tiếp thị.","Để dễ dàng thu hút vốn đầu tư.","Để giảm chi phí phát triển sản phẩm.","Để đảm bảo an toàn và hiệu quả của sản phẩm."],"a":3},{"id":171,"orig":174,"c":9,"q":"Lý do nào sau đây là nguyên nhân chính làm cho khởi nghiệp trong lĩnh vực công nghệ sinh học cần thời gian dài để phát triển sản phẩm?","o":["Thiếu vốn đầu tư ban đầu.","Cạnh tranh trên thị trường lớn.","Quy trình nghiên cứu và phát triển sản phẩm trải qua nhiều giai đoạn.","Khó khăn trong việc tuyển dụng nhân viên."],"a":2},{"id":172,"orig":175,"c":9,"q":"Doanh thu chính của doanh nghiệp sản xuất cây giống hoa bằng công nghệ nuôi cấy mô tế bào thực vật đến từ nguồn nào sau đây?","o":["Bán phân bón, thuốc trừ sâu.","Chuyển giao quy trình kỹ thuật.","Bán cây giống nuôi cấy mô.","Dịch vụ đào tạo, tham quan."],"a":2},{"id":173,"orig":176,"c":9,"q":"Doanh thu chính của doanh nghiệp sản xuất nấm ăn, nấm dược liệu đến từ nguồn nào sau đây?","o":["Bán vật tư, nguyên liệu trồng nấm.","Bán các sản phẩm nấm.","Chuyển giao quy trình kỹ thuật.","Dịch vụ tham quan, trải nghiệm."],"a":1},{"id":174,"orig":177,"c":9,"q":"Tính đến năm 2025, quốc gia dưới đây sản xuất ra sản lượng nấm lớn nhất thế giới?","o":["Nhật Bản.","Hàn Quốc.","Trung Quốc.","Việt Nam."],"a":2},{"id":175,"orig":178,"c":9,"q":"Yếu tố nào dưới đây là nguyên nhân chính khiến khởi nghiệp trong công nghệ sinh học có chi phí đầu tư cao?","o":["Chi phí cho nghiên cứu và phát triển sản phẩm.","Chi phí quản lý doanh nghiệp.","Chi phí tuyển dụng nhân viên.","Chi phí quảng cáo sản phẩm."],"a":0},{"id":176,"orig":179,"c":9,"q":"Phát biểu nào sau đây đúng về ưu điểm mô hình sản xuất cây giống hoa bằng công nghệ nuôi cấy mô tế bào thực vật so với mô hình sản xuất cây giống truyền thống?","o":["Chi phí đầu tư thấp.","Công nghệ sản xuất đơn giản.","Cây giống đồng đều, sạch bệnh.","Có thể áp dụng với tất cả các loại cây trồng."],"a":2},{"id":177,"orig":180,"c":9,"q":"Chi phí nào sau đây có nhiều biến động nhất trong mô hình sản xuất nấm ăn và nấm dược liệu?","o":["Nhân công.","Năng lượng.","Thiết bị, máy móc.","Nhà xưởng."],"a":1,"n":"Lưu ý: Bản PDF scan đánh dấu đậm Nhân công, trong khi đề cương chuẩn theo chương ghi đáp án là Năng lượng."},{"id":178,"orig":181,"c":9,"q":"Thị trường công nghệ sinh học ứng dụng trong lĩnh vực nào sau đây chiếm tỉ lệ cao nhất?","o":["Tài nguyên thiên nhiên và môi trường.","Công nghiệp chế biến.","Sức khỏe.","Thực phẩm và Nông nghiệp."],"a":2},{"id":179,"orig":182,"c":9,"q":"Chi phí nào sau đây có nhiều biến động nhất trong mô hình sản xuất khi sản xuất cây giống hoa bằng công nghệ nuôi cấy mô tế bào thực vật?","o":["Nhân công.","Thiết bị, máy móc.","Năng lượng.","Nhà xưởng."],"a":2},{"id":180,"orig":183,"c":9,"q":"Trong các yếu tố sau, yếu tố nào giúp giảm thiểu chi phí khởi nghiệp trong lĩnh vực công nghệ sinh học?","o":["Mở rộng quy mô sản xuất.","Tăng cường hợp tác với các viện nghiên cứu.","Tăng lương cho nhân viên.","Đầu tư nhiều hơn vào quảng cáo."],"a":1},{"id":181,"orig":184,"c":9,"q":"Yếu tố nào dưới đây có thể giúp giảm thời gian phát triển sản phẩm trong lĩnh vực công nghệ sinh học?","o":["Mở rộng hoạt động tiếp thị.","Tăng cường hợp tác với các trường đại học và viện nghiên cứu","Tăng số lượng nhân viên.","Tăng cường chi phí cho quảng cáo."],"a":1},{"id":182,"orig":185,"c":9,"q":"Khách hàng chính mua sản phẩm của mô hình khởi nghiệp sản xuất cây giống hoa bằng công nghệ nuôi cấy mô tế bào thực vật là","o":["nhà vườn, trang trại, doanh nghiệp sản xuất hoa.","đơn vị nghiên cứu khoa học.","đơn vị chế biến nông sản.","công ty thu mua nông sản."],"a":0},{"id":183,"orig":186,"c":10,"q":"Đâu không phải là xu hướng phát triển của ngành công nghiệp thực phẩm?","o":["Quản lý an toàn thực phẩm và tăng cường thị trường tiêu thụ trực tuyến","Phát triển các sản phẩm thực phẩm đáp ứng xu hướng bảo vệ sức khỏe và lối sống lành mạnh","Chuyển đổi số là tương lai của ngành công nghiệp thực phẩm","Không nhất thiết phải chuyển đổi số"],"a":3},{"id":184,"orig":187,"c":10,"q":"Mục tiêu chính của phương pháp 5S trong các cơ sở kinh doanh thực phẩm là:","o":["Sắp xếp các vật dụng cần thiết theo trật tự, dễ tìm kiếm và sử dụng.","Loại bỏ những thứ không cần thiết tại nơi làm việc.","Nâng cao hiệu quả làm việc, giảm lãng phí. Tạo ra một môi trường làm việc an toàn, sạch sẽ và hiệu quả.","Làm sạch nơi làm việc để phát hiện và ngăn chặn các vấn đề."],"a":2},{"id":185,"orig":188,"c":10,"q":"Một trong những lợi thế của ngành công nghiệp thực phẩm Việt Nam là:","o":["Công nghệ thực phẩm được Chính phủ lựa chọn là một trong những ngành công nghiệp chủ lực ưu tiên phát triển trong giai đoạn 2025, tầm nhìn 2035, đóng vai trò quan trọng trong việc phát triển kinh tế - xã hội, thúc đẩy các hoạt động xuất khẩu hàng hóa.","Cạnh tranh cao và sự biến động của thị trường","Yêu cầu pháp lý và tiêu chuẩn ngành","Thách thức về quản lý thương hiệu, dư luận và chuyển đổi số là tương lai của ngành công nghiệp thực phẩm."],"a":0},{"id":186,"orig":189,"c":10,"q":"Đặc điểm đặc trưng của ngành công nghiệp thực phẩm so với các ngành khác là:","o":["Vấn đề an toàn thực phẩm","Vấn đề chất lượng hàng hóa","Cạnh tranh cao và sự biến động của thị trường","Vấn đề xuất nhập khẩu"],"a":0},{"id":187,"orig":190,"c":10,"q":"Quá trình truy xuất nguồn gốc thực phẩm liên quan đến:","o":["Việc theo dõi lịch sử của sản phẩm thực phẩm và chỉ chia sẻ toàn bộ dữ liệu đó với cơ quan quản lý nhà nước.","Việc truy tìm đường đi của thực phẩm từ đại lý bán hàng đến tay người tiêu dùng","Việc kiểm tra ngược lại để xem địa chỉ nhà máy sản xuất thực phẩm ở đâu","Việc theo dõi lịch sử của sản phẩm thực phẩm và chia sẻ dữ liệu đó xuyên suốt toàn bộ quy trình sản xuất, chế biến, phân phối từ nông trại, nhà máy đến tay người tiêu dùng."],"a":3},{"id":188,"orig":191,"c":10,"q":"Vòng đời sản phẩm thực phẩm phụ thuộc vào:","o":["Thói quen tiêu dùng của khách hàng","Phương pháp tiếp thị của doanh nghiệp","Loại sản phẩm thực phẩm người tiêu dùng sử dụng","Tất cả đều đúng"],"a":3},{"id":189,"orig":192,"c":10,"q":"Phân phối thực phẩm bao gồm các bước sau:","o":["Lưu trữ và bảo quản sản phẩm","Vận chuyển","Tiếp thị các sản phẩm thực phẩm cho người tiêu dùng.","Tất cả đều đúng"],"a":3},{"id":190,"orig":193,"c":10,"q":"Nghiên cứu & phát triển sản phẩm thực phẩm: (gọi tắt là R&D) nhằm mục đích:","o":["Tạo ra sản phẩm mới hoàn toàn","Hạ giá thành sản phẩm","Tạo ra những sản phẩm mới, với sự khác biệt, nâng cấp và cải tiến cả về tính năng, thiết kế cũng như sử dụng so với sản phẩm cũ.","Thay đổi tính năng sản phẩm"],"a":2}]};
+</script>
+<script>
+(function () {
+  "use strict";
+
+  const DATA = window.__QUIZ_DATA__;
+  if (!DATA || !Array.isArray(DATA.questions)) {
+    document.body.innerHTML = "<p style='padding:2rem;font-family:sans-serif'>Không tải được dữ liệu câu hỏi.</p>";
+    return;
+  }
+
+  const QUESTIONS = DATA.questions;
+  const CHAPTERS = DATA.chapters;
+  const Q_BY_ID = new Map(QUESTIONS.map(q => [q.id, q]));
+  const CHAP_BY_NUM = new Map(CHAPTERS.map(c => [c.num, c]));
+  const LABELS = ["A", "B", "C", "D"];
+
+  const LS_KEY = "kn_vhkd_quiz_v1";
+
+  function loadStore() {
+    try {
+      const raw = localStorage.getItem(LS_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          wrong: Array.isArray(parsed.wrong) ? parsed.wrong : [],
+          starred: Array.isArray(parsed.starred) ? parsed.starred : [],
+          attempts: Number(parsed.attempts) || 0,
+          bestScore: typeof parsed.bestScore === "number" ? parsed.bestScore : null,
+          theme: parsed.theme || null,
+          session: parsed.session || null
+        };
+      }
+    } catch (e) {}
+    return { wrong: [], starred: [], attempts: 0, bestScore: null, theme: null, session: null };
+  }
+
+  let store = loadStore();
+  function saveStore() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(store)); } catch (e) {}
+  }
+
+  // Theme management (respects Antigravity host theme + standalone toggle)
+  function detectInitialTheme() {
+    if (store.theme === "dark" || store.theme === "light") return store.theme;
+    if (document.documentElement.classList.contains("dark")) return "dark";
+    if (document.documentElement.classList.contains("light")) return "light";
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) return "dark";
+    return "light";
+  }
+
+  function applyTheme(theme) {
+    document.body.setAttribute("data-theme", theme);
+    const sun = document.getElementById("iconSun");
+    const moon = document.getElementById("iconMoon");
+    if (theme === "dark") {
+      sun.classList.remove("hidden");
+      moon.classList.add("hidden");
+    } else {
+      sun.classList.add("hidden");
+      moon.classList.remove("hidden");
+    }
+  }
+
+  applyTheme(detectInitialTheme());
+  window.addEventListener("themechange", () => {
+    if (!store.theme) applyTheme(detectInitialTheme());
+  });
+
+  // Setup state
+  const config = {
+    mode: "practice",      // "practice" | "exam"
+    source: "chapters",    // "chapters" | "wrong" | "starred" | "notes"
+    chapters: new Set(CHAPTERS.map(c => c.num)),
+    count: 40,             // 0 = all
+    timerMin: 30,          // 0 = unlimited
+    shuffleQ: true,
+    shuffleO: true,
+    autoNext: false
+  };
+
+  let session = null;      // Active quiz session
+  let timerInterval = null;
+  let lastResult = null;
+  let navOpen = window.innerWidth >= 860;
+  let bankHideAns = false;
+  let bankQuickFilter = "all";
+  let reviewFilter = "all";
+  let autoNextTimeout = null;
+
+  // Helpers
+  const $ = id => document.getElementById(id);
+
+  function showToast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove("show"), 2300);
+  }
+
+  function normalizeVN(str) {
+    return (str || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d")
+      .replace(/Đ/g, "D")
+      .toLowerCase();
+  }
+
+  function escapeHTML(str) {
+    return String(str).replace(/[&<>"']/g, ch => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[ch]));
+  }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function formatMMSS(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+  }
+
+  function showView(viewId) {
+    ["viewSetup", "viewQuiz", "viewResult", "viewBank"].forEach(id => {
+      $(id).classList.toggle("hidden", id !== viewId);
+    });
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function buildConfigHash() {
+    const parts = [];
+    parts.push("mode=" + config.mode);
+    if (config.source === "chapters") {
+      if (config.chapters.size < CHAPTERS.length && config.chapters.size > 0) {
+        parts.push("ch=" + Array.from(config.chapters).sort((a, b) => a - b).join(","));
+      }
+    } else if (config.source === "notes") {
+      parts.push("src=notes");
+    }
+    if (config.count > 0) parts.push("n=" + config.count);
+    if (config.mode === "exam" && config.timerMin > 0) parts.push("t=" + config.timerMin);
+    if (!config.shuffleQ) parts.push("sq=0");
+    if (!config.shuffleO) parts.push("so=0");
+    return "#" + parts.join("&");
+  }
+
+  function parseHashConfig() {
+    const hash = (location.hash || "").replace(/^#/, "");
+    if (!hash) return;
+    const params = new URLSearchParams(hash);
+    if (params.get("mode") === "exam" || params.get("mode") === "practice") {
+      config.mode = params.get("mode");
+    }
+    if (params.get("src") === "notes") {
+      config.source = "notes";
+    } else if (params.get("ch")) {
+      const nums = params.get("ch").split(",").map(Number).filter(n => CHAP_BY_NUM.has(n));
+      if (nums.length > 0) {
+        config.source = "chapters";
+        config.chapters = new Set(nums);
+      }
+    }
+    if (params.has("n")) {
+      const n = Number(params.get("n"));
+      if (!Number.isNaN(n) && n >= 0) config.count = n;
+    }
+    if (params.has("t")) {
+      const t = Number(params.get("t"));
+      if (!Number.isNaN(t) && t >= 0) config.timerMin = t;
+    }
+    if (params.get("sq") === "0") config.shuffleQ = false;
+    if (params.get("so") === "0") config.shuffleO = false;
+    if (params.get("view") === "bank") {
+      openBank();
+    }
+  }
+
+  function getPoolQuestions() {
+    if (config.source === "wrong") {
+      const s = new Set(store.wrong);
+      return QUESTIONS.filter(q => s.has(q.id));
+    }
+    if (config.source === "starred") {
+      const s = new Set(store.starred);
+      return QUESTIONS.filter(q => s.has(q.id));
+    }
+    if (config.source === "notes") {
+      return QUESTIONS.filter(q => Boolean(q.n));
+    }
+    return QUESTIONS.filter(q => config.chapters.has(q.c));
+  }
+
+  function renderSetup() {
+    // Stats
+    $("statAttempts").textContent = store.attempts;
+    $("statBest").textContent = store.bestScore !== null ? store.bestScore.toFixed(1) + "/10" : "—";
+    $("statWrong").textContent = store.wrong.length;
+    $("statStarred").textContent = store.starred.length;
+
+    $("chipAllCount").textContent = QUESTIONS.length;
+    $("chipWrongCount").textContent = store.wrong.length;
+    $("chipStarCount").textContent = store.starred.length;
+    $("chipNoteCount").textContent = QUESTIONS.filter(q => Boolean(q.n)).length;
+
+    // Mode active
+    document.querySelectorAll(".mode-card").forEach(el => {
+      el.classList.toggle("active", el.dataset.mode === config.mode);
+    });
+    $("timerFieldWrap").style.opacity = config.mode === "exam" ? "1" : "0.5";
+    $("timerSelect").disabled = config.mode !== "exam";
+
+    // Source tabs
+    document.querySelectorAll("#sourceTabs .chip").forEach(el => {
+      el.classList.toggle("active", el.dataset.source === config.source);
+    });
+
+    // Chapters grid
+    const grid = $("chapterGrid");
+    grid.classList.toggle("hidden", config.source !== "chapters");
+    $("btnSelectAllCh").classList.toggle("hidden", config.source !== "chapters");
+    $("btnClearCh").classList.toggle("hidden", config.source !== "chapters");
+
+    if (config.source === "chapters") {
+      grid.innerHTML = CHAPTERS.map(c => {
+        const sel = config.chapters.has(c.num);
+        return `
+          <button type="button" class="chap-item ${sel ? "selected" : ""}" data-ch="${c.num}">
+            <span class="chap-check" aria-hidden="true">${sel ? '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : ""}</span>
+            <span class="chap-body">
+              <span class="chap-name">Chương ${c.num}. ${escapeHTML(c.name)}</span>
+              <span class="chap-count">${c.count} câu hỏi</span>
+            </span>
+          </button>`;
+      }).join("");
+      grid.querySelectorAll(".chap-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const num = Number(btn.dataset.ch);
+          if (config.chapters.has(num)) config.chapters.delete(num);
+          else config.chapters.add(num);
+          renderSetup();
+        });
+      });
+    }
+
+    // Count buttons
+    document.querySelectorAll("#countGroup .seg-btn").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.count) === config.count);
+    });
+    $("timerSelect").value = String(config.timerMin);
+    $("optShuffleQ").checked = config.shuffleQ;
+    $("optShuffleO").checked = config.shuffleO;
+    $("optAutoNext").checked = config.autoNext;
+
+    // Summary
+    const pool = getPoolQuestions();
+    const actual = config.count === 0 ? pool.length : Math.min(config.count, pool.length);
+    const modeName = config.mode === "exam" ? "Thi thử" : "Luyện tập";
+    let extra = config.mode === "exam" && config.timerMin > 0 ? ` • ${config.timerMin} phút` : "";
+    if (pool.length === 0) {
+      $("launchSummary").innerHTML = "Chưa có câu hỏi nào trong mục này. Hãy chọn chương hoặc nguồn khác.";
+      $("btnStart").disabled = true;
+    } else {
+      $("launchSummary").innerHTML = `Sẵn sàng: <strong>${actual}</strong> / <strong>${pool.length}</strong> câu • ${modeName}${extra}`;
+      $("btnStart").disabled = false;
+    }
+
+    // Resume banner
+    if (store.session && Array.isArray(store.session.items) && store.session.items.length > 0) {
+      const answered = store.session.items.filter(it => it.picked !== null).length;
+      $("resumeText").textContent = `(${store.session.mode === "exam" ? "Thi thử" : "Luyện tập"} — ${answered}/${store.session.items.length} câu)`;
+      $("resumeBanner").classList.remove("hidden");
+    } else {
+      $("resumeBanner").classList.add("hidden");
+    }
+  }
+
+  // Start Quiz
+  function startQuiz(customPool, customMode) {
+    const pool = customPool || getPoolQuestions();
+    if (pool.length === 0) {
+      showToast("Không có câu hỏi nào để bắt đầu.");
+      return;
+    }
+    const mode = customMode || config.mode;
+    let selected = config.shuffleQ ? shuffle(pool) : pool.slice();
+    if (!customPool && config.count > 0) {
+      selected = selected.slice(0, config.count);
+    }
+
+    const items = selected.map(q => {
+      const order = config.shuffleO ? shuffle([0, 1, 2, 3]) : [0, 1, 2, 3];
+      return {
+        id: q.id,
+        order,       // order[displayIdx] = original option idx
+        picked: null // displayIdx chosen by user
+      };
+    });
+
+    session = {
+      mode,
+      items,
+      idx: 0,
+      startedAt: Date.now(),
+      timeLimitSec: mode === "exam" && config.timerMin > 0 ? config.timerMin * 60 : 0,
+      elapsedSec: 0,
+      autoNext: config.autoNext
+    };
+
+    store.session = session;
+    saveStore();
+    enterQuizView();
+  }
+
+  function enterQuizView() {
+    clearInterval(timerInterval);
+    clearTimeout(autoNextTimeout);
+    showView("viewQuiz");
+    $("quizModeBadge").textContent = session.mode === "exam" ? "Thi thử" : "Luyện tập";
+    $("quizScoreLive").classList.toggle("hidden", session.mode !== "practice");
+    $("quizTimer").classList.toggle("hidden", session.mode !== "exam" && false);
+
+    // Update nav panel visibility
+    $("navPanel").classList.toggle("hidden", !navOpen);
+    $("quizLayout").classList.toggle("with-nav", navOpen);
+
+    // Start timer
+    const tick = () => {
+      if (!session) return;
+      const nowSec = Math.floor((Date.now() - session.startedAt) / 1000);
+      session.elapsedSec = nowSec;
+      if (session.timeLimitSec > 0) {
+        const left = Math.max(0, session.timeLimitSec - nowSec);
+        $("timerText").textContent = formatMMSS(left);
+        $("quizTimer").classList.toggle("urgent", left <= 60);
+        if (left === 0) {
+          clearInterval(timerInterval);
+          showToast("Hết giờ! Đang tự động nộp bài...");
+          finishQuiz();
+        }
+      } else {
+        $("timerText").textContent = formatMMSS(nowSec);
+        $("quizTimer").classList.remove("urgent");
+      }
+    };
+    $("quizTimer").classList.remove("hidden");
+    tick();
+    timerInterval = setInterval(tick, 1000);
+
+    renderQuizQuestion();
+  }
+
+  function getItemStats(item) {
+    const q = Q_BY_ID.get(item.id);
+    const correctDisplayIdx = item.order.indexOf(q.a);
+    const isAnswered = item.picked !== null;
+    const isCorrect = isAnswered && item.picked === correctDisplayIdx;
+    return { q, correctDisplayIdx, isAnswered, isCorrect };
+  }
+
+  function renderQuizQuestion() {
+    if (!session) return;
+    const total = session.items.length;
+    const item = session.items[session.idx];
+    const { q, correctDisplayIdx, isAnswered, isCorrect } = getItemStats(item);
+    const chap = CHAP_BY_NUM.get(q.c);
+    const isPracticeLocked = session.mode === "practice" && isAnswered;
+
+    const answeredTotal = session.items.filter(it => it.picked !== null).length;
+    const correctTotal = session.items.filter(it => getItemStats(it).isCorrect).length;
+
+    $("quizCounter").textContent = `Câu ${session.idx + 1} / ${total}`;
+    $("quizProgressFill").style.width = `${Math.round(((session.idx + 1) / total) * 100)}%`;
+    $("answeredCountMeta").textContent = `Đã trả lời: ${answeredTotal}/${total}`;
+    $("navProgress").textContent = `${answeredTotal}/${total}`;
+    if (session.mode === "practice") {
+      $("quizScoreLive").textContent = `Đúng: ${correctTotal}/${answeredTotal}`;
+    }
+
+    $("qChapTag").textContent = `Chương ${q.c}: ${chap ? chap.name : ""} • #${q.orig} đề cương`;
+
+    const starred = store.starred.includes(q.id);
+    $("btnStarQ").classList.toggle("active", starred);
+    $("btnStarQ").querySelector("svg").setAttribute("fill", starred ? "currentColor" : "none");
+    $("starLabel").textContent = starred ? "Đã đánh dấu" : "Đánh dấu";
+
+    $("qText").textContent = q.q;
+
+    const list = $("optionsList");
+    list.innerHTML = item.order.map((origIdx, dispIdx) => {
+      let cls = "opt-btn";
+      let mark = "";
+      if (isPracticeLocked) {
+        cls += " locked";
+        if (dispIdx === correctDisplayIdx) {
+          cls += " correct";
+          mark = "✓ Đúng";
+        } else if (dispIdx === item.picked) {
+          cls += " wrong";
+          mark = "✕ Sai";
+        }
+      } else if (item.picked === dispIdx) {
+        cls += " selected";
+      }
+      return `
+        <button type="button" class="${cls}" data-disp="${dispIdx}" ${isPracticeLocked ? "aria-disabled=\"true\"" : ""}>
+          <span class="opt-letter">${LABELS[dispIdx]}</span>
+          <span class="opt-content">${escapeHTML(q.o[origIdx])}</span>
+          ${mark ? `<span class="opt-mark">${mark}</span>` : ""}
+        </button>`;
+    }).join("");
+
+    if (!isPracticeLocked) {
+      list.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => selectOption(Number(btn.dataset.disp)));
+      });
+    }
+
+    // Feedback & note in Practice mode
+    const fb = $("feedbackBox");
+    const nb = $("noteBox");
+    if (isPracticeLocked) {
+      fb.classList.remove("hidden", "ok", "err");
+      if (isCorrect) {
+        fb.classList.add("ok");
+        fb.textContent = "Chính xác! Tiếp tục phát huy nhé.";
+      } else {
+        fb.classList.add("err");
+        fb.textContent = `Chưa đúng. Đáp án đúng là ${LABELS[correctDisplayIdx]}.`;
+      }
+      if (q.n) {
+        nb.textContent = q.n;
+        nb.classList.remove("hidden");
+      } else {
+        nb.classList.add("hidden");
+      }
+    } else {
+      fb.classList.add("hidden");
+      nb.classList.add("hidden");
+    }
+
+    // Prev / Next buttons
+    $("btnPrevQ").disabled = session.idx === 0;
+    const isLast = session.idx === total - 1;
+    $("btnNextQ").innerHTML = isLast
+      ? `Nộp bài <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>`
+      : `Câu tiếp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>`;
+
+    renderNavGrid();
+  }
+
+  function renderNavGrid() {
+    if (!session) return;
+    const starSet = new Set(store.starred);
+    const grid = $("navGrid");
+    grid.innerHTML = session.items.map((it, i) => {
+      const { isAnswered, isCorrect } = getItemStats(it);
+      let cls = "nav-dot";
+      if (i === session.idx) cls += " current";
+      if (isAnswered) {
+        if (session.mode === "practice") cls += isCorrect ? " ok" : " err";
+        else cls += " answered";
+      }
+      if (starSet.has(it.id)) cls += " starred";
+      return `<button type="button" class="${cls}" data-idx="${i}" aria-label="Câu ${i + 1}">${i + 1}</button>`;
+    }).join("");
+
+    grid.querySelectorAll(".nav-dot").forEach(btn => {
+      btn.addEventListener("click", () => {
+        clearTimeout(autoNextTimeout);
+        session.idx = Number(btn.dataset.idx);
+        store.session = session;
+        saveStore();
+        renderQuizQuestion();
+        if (window.innerWidth < 860) {
+          navOpen = false;
+          $("navPanel").classList.add("hidden");
+        }
+      });
+    });
+  }
+
+  function selectOption(dispIdx) {
+    if (!session) return;
+    const item = session.items[session.idx];
+    const { q, correctDisplayIdx, isAnswered } = getItemStats(item);
+    if (session.mode === "practice" && isAnswered) return;
+
+    item.picked = dispIdx;
+
+    // Immediately track wrong list in Practice mode
+    if (session.mode === "practice") {
+      const isRight = dispIdx === correctDisplayIdx;
+      const wIdx = store.wrong.indexOf(q.id);
+      if (!isRight && wIdx === -1) store.wrong.push(q.id);
+      if (isRight && wIdx !== -1) store.wrong.splice(wIdx, 1);
+    }
+
+    store.session = session;
+    saveStore();
+    renderQuizQuestion();
+
+    if (session.mode === "practice" && session.autoNext && dispIdx === correctDisplayIdx && session.idx < session.items.length - 1) {
+      clearTimeout(autoNextTimeout);
+      autoNextTimeout = setTimeout(() => {
+        if (session && session.idx < session.items.length - 1) {
+          session.idx++;
+          renderQuizQuestion();
+        }
+      }, 650);
+    }
+  }
+
+  function toggleStarCurrent() {
+    if (!session) return;
+    const id = session.items[session.idx].id;
+    toggleStarId(id);
+    renderQuizQuestion();
+  }
+
+  function toggleStarId(id) {
+    const i = store.starred.indexOf(id);
+    if (i === -1) {
+      store.starred.push(id);
+      showToast("Đã đánh dấu câu hỏi");
+    } else {
+      store.starred.splice(i, 1);
+      showToast("Đã bỏ đánh dấu");
+    }
+    saveStore();
+  }
+
+  function askSubmitQuiz() {
+    if (!session) return;
+    const blank = session.items.filter(it => it.picked === null).length;
+    if (blank > 0) {
+      $("confirmBody").textContent = `Bạn còn ${blank} câu chưa trả lời. Bạn vẫn muốn nộp bài ngay bây giờ chứ?`;
+      $("confirmModal").classList.remove("hidden");
+    } else {
+      finishQuiz();
+    }
+  }
+
+  function finishQuiz() {
+    if (!session) return;
+    clearInterval(timerInterval);
+    clearTimeout(autoNextTimeout);
+    $("confirmModal").classList.add("hidden");
+
+    const elapsed = Math.floor((Date.now() - session.startedAt) / 1000);
+    let correct = 0, wrong = 0, blank = 0;
+    const wrongIds = [];
+    const byChapter = new Map();
+
+    const wrongSet = new Set(store.wrong);
+
+    const details = session.items.map(it => {
+      const { q, correctDisplayIdx, isAnswered, isCorrect } = getItemStats(it);
+      if (!byChapter.has(q.c)) byChapter.set(q.c, { num: q.c, ok: 0, total: 0 });
+      const chStat = byChapter.get(q.c);
+      chStat.total++;
+
+      if (!isAnswered) {
+        blank++;
+        wrongIds.push(q.id);
+      } else if (isCorrect) {
+        correct++;
+        chStat.ok++;
+        wrongSet.delete(q.id);
+      } else {
+        wrong++;
+        wrongIds.push(q.id);
+        wrongSet.add(q.id);
+      }
+      return { q, order: it.order, picked: it.picked, correctDisplayIdx, isAnswered, isCorrect };
+    });
+
+    const total = session.items.length;
+    const score10 = total > 0 ? (correct / total) * 10 : 0;
+    const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+    store.wrong = Array.from(wrongSet);
+    store.attempts++;
+    if (store.bestScore === null || score10 > store.bestScore) store.bestScore = score10;
+    store.session = null;
+    saveStore();
+
+    lastResult = {
+      mode: session.mode,
+      total,
+      correct,
+      wrong,
+      blank,
+      elapsed,
+      score10,
+      pct,
+      wrongIds,
+      byChapter: Array.from(byChapter.values()).sort((a, b) => a.num - b.num),
+      details
+    };
+
+    session = null;
+    renderResult();
+    showView("viewResult");
+  }
+
+  function renderResult() {
+    if (!lastResult) return;
+    const r = lastResult;
+
+    $("resScore10").textContent = r.score10.toFixed(1);
+    const circ = 326.73;
+    const arc = $("scoreArc");
+    arc.style.strokeDashoffset = String(circ * (1 - r.pct / 100));
+    arc.style.stroke = r.score10 >= 8 ? "var(--ok)" : r.score10 >= 5 ? "var(--accent)" : "var(--err)";
+
+    let heading = "Cố gắng thêm nhé!";
+    if (r.score10 >= 9) heading = "Xuất sắc!";
+    else if (r.score10 >= 8) heading = "Rất tốt!";
+    else if (r.score10 >= 6.5) heading = "Khá tốt!";
+    else if (r.score10 >= 5) heading = "Đạt yêu cầu";
+    $("resHeading").textContent = heading;
+    $("resSub").textContent = `Bạn trả lời đúng ${r.correct}/${r.total} câu (${r.pct}%) ở chế độ ${r.mode === "exam" ? "Thi thử" : "Luyện tập"}.`;
+
+    $("resCorrect").textContent = r.correct;
+    $("resWrong").textContent = r.wrong;
+    $("resBlank").textContent = r.blank;
+    $("resTime").textContent = formatMMSS(r.elapsed);
+
+    $("btnRetryWrong").disabled = r.wrongIds.length === 0;
+    $("btnRetryWrong").textContent = r.wrongIds.length > 0 ? `Ôn lại ${r.wrongIds.length} câu sai/bỏ qua` : "Không có câu sai 🎉";
+
+    // Chapter bars
+    $("resChapBars").innerHTML = r.byChapter.map(ch => {
+      const info = CHAP_BY_NUM.get(ch.num);
+      const p = ch.total ? Math.round((ch.ok / ch.total) * 100) : 0;
+      const color = p >= 80 ? "var(--ok)" : p >= 50 ? "var(--accent)" : "var(--err)";
+      return `
+        <div class="chap-bar-row">
+          <span class="chap-bar-label" title="Chương ${ch.num}. ${escapeHTML(info ? info.name : "")}">Ch.${ch.num}: ${escapeHTML(info ? info.name : "")}</span>
+          <div class="chap-bar-track"><div class="chap-bar-fill" style="width:${p}%;background:${color};"></div></div>
+          <span class="chap-bar-num">${ch.ok}/${ch.total} (${p}%)</span>
+        </div>`;
+    }).join("");
+
+    reviewFilter = "all";
+    document.querySelectorAll("#reviewFilterTabs .chip").forEach(el => {
+      el.classList.toggle("active", el.dataset.rf === "all");
+    });
+    renderReviewList();
+  }
+
+  function renderReviewList() {
+    if (!lastResult) return;
+    const starSet = new Set(store.starred);
+    const items = lastResult.details.filter(d => {
+      if (reviewFilter === "wrong") return !d.isCorrect;
+      if (reviewFilter === "correct") return d.isCorrect;
+      if (reviewFilter === "starred") return starSet.has(d.q.id);
+      return true;
+    });
+
+    if (items.length === 0) {
+      $("reviewList").innerHTML = `<p style="color:var(--ink-muted);text-align:center;padding:1.5rem 0;">Không có câu hỏi nào trong bộ lọc này.</p>`;
+      return;
+    }
+
+    $("reviewList").innerHTML = items.map((d, idx) => {
+      const statusCls = d.isCorrect ? "status-ok" : "status-err";
+      const badge = d.isCorrect ? "✓ Đúng" : d.isAnswered ? "✕ Sai" : "— Bỏ qua";
+      const badgeColor = d.isCorrect ? "var(--ok-text)" : "var(--err-text)";
+      return `
+        <article class="review-item ${statusCls}">
+          <div class="review-head">
+            <span class="q-tag">Chương ${d.q.c} • #${d.q.orig} đề cương</span>
+            <span style="font-size:0.82rem;font-weight:700;color:${badgeColor};">${badge}</span>
+          </div>
+          <p class="review-q">${escapeHTML(d.q.q)}</p>
+          <div class="review-opts">
+            ${d.order.map((origIdx, dispIdx) => {
+              let cls = "rev-opt";
+              if (dispIdx === d.correctDisplayIdx) cls += " is-correct";
+              else if (dispIdx === d.picked) cls += " is-wrong";
+              return `<div class="${cls}"><span class="rev-opt-label">${LABELS[dispIdx]}.</span><span>${escapeHTML(d.q.o[origIdx])}</span></div>`;
+            }).join("")}
+          </div>
+          ${d.q.n ? `<div class="note-box" style="margin-top:0.65rem;">${escapeHTML(d.q.n)}</div>` : ""}
+        </article>`;
+    }).join("");
+  }
+
+  // Question Bank
+  function initBankDropdown() {
+    const sel = $("bankChapFilter");
+    sel.innerHTML = `<option value="0">Tất cả 10 chương (190 câu)</option>` +
+      CHAPTERS.map(c => `<option value="${c.num}">Chương ${c.num}. ${escapeHTML(c.name)} (${c.count})</option>`).join("");
+  }
+
+  function openBank() {
+    clearInterval(timerInterval);
+    showView("viewBank");
+    renderBankList();
+  }
+
+  function renderBankList() {
+    const term = normalizeVN($("bankSearch").value.trim());
+    const chapNum = Number($("bankChapFilter").value) || 0;
+    const wrongSet = new Set(store.wrong);
+    const starSet = new Set(store.starred);
+
+    const filtered = QUESTIONS.filter(q => {
+      if (chapNum && q.c !== chapNum) return false;
+      if (bankQuickFilter === "notes" && !q.n) return false;
+      if (bankQuickFilter === "wrong" && !wrongSet.has(q.id)) return false;
+      if (bankQuickFilter === "starred" && !starSet.has(q.id)) return false;
+      if (term) {
+        const hay = normalizeVN(q.q + " " + q.o.join(" ") + " " + (q.n || ""));
+        if (!hay.includes(term)) return false;
+      }
+      return true;
+    });
+
+    $("bankCountMeta").textContent = `Hiển thị ${filtered.length} / ${QUESTIONS.length} câu`;
+
+    if (filtered.length === 0) {
+      $("bankList").innerHTML = `<div class="card" style="text-align:center;color:var(--ink-muted);padding:2rem;">Không tìm thấy câu hỏi phù hợp.</div>`;
+      return;
+    }
+
+    $("bankList").innerHTML = filtered.map(q => {
+      const starred = starSet.has(q.id);
+      return `
+        <article class="review-item" data-qid="${q.id}">
+          <div class="review-head">
+            <span class="q-tag">Chương ${q.c} • Câu #${q.orig} đề cương</span>
+            <button type="button" class="star-btn no-print ${starred ? "active" : ""}" data-star-id="${q.id}">
+              <svg viewBox="0 0 24 24" fill="${starred ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>${starred ? "Đã lưu" : "Lưu"}</span>
+            </button>
+          </div>
+          <p class="review-q">${escapeHTML(q.q)}</p>
+          <div class="review-opts">
+            ${q.o.map((txt, oi) => {
+              const isAns = oi === q.a;
+              const cls = "rev-opt" + (isAns && !bankHideAns ? " is-correct" : "");
+              return `<div class="${cls}" data-ans="${isAns ? "1" : "0"}"><span class="rev-opt-label">${LABELS[oi]}.</span><span>${escapeHTML(txt)}</span></div>`;
+            }).join("")}
+          </div>
+          ${bankHideAns ? `<button type="button" class="ans-hidden-tip no-print" data-reveal="${q.id}">Hiện đáp án đúng</button>` : ""}
+          ${q.n ? `<div class="note-box ${bankHideAns ? "hidden" : ""}" data-note="${q.id}" style="margin-top:0.65rem;">${escapeHTML(q.n)}</div>` : ""}
+        </article>`;
+    }).join("");
+
+    $("bankList").querySelectorAll("[data-star-id]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        toggleStarId(Number(btn.dataset.starId));
+        renderBankList();
+      });
+    });
+
+    $("bankList").querySelectorAll("[data-reveal]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".review-item");
+        const ansEl = card.querySelector('[data-ans="1"]');
+        if (ansEl) ansEl.classList.add("is-correct");
+        const noteEl = card.querySelector("[data-note]");
+        if (noteEl) noteEl.classList.remove("hidden");
+        btn.remove();
+      });
+    });
+  }
+
+  function exportCsv() {
+    const headers = ["STT", "Cau_goc", "Chuong", "Ten_chuong", "Cau_hoi", "A", "B", "C", "D", "Dap_an_dung", "Noi_dung_dap_an", "Luu_y"];
+    const csvCell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const rows = [headers.map(csvCell).join(",")];
+    QUESTIONS.forEach(q => {
+      const ch = CHAP_BY_NUM.get(q.c);
+      rows.push([
+        q.id, q.orig, q.c, ch ? ch.name : "", q.q,
+        q.o[0], q.o[1], q.o[2], q.o[3],
+        LABELS[q.a], q.o[q.a], q.n || ""
+      ].map(csvCell).join(","));
+    });
+    const blob = new Blob(["\uFEFF" + rows.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "ngan_hang_cau_hoi_khoi_nghiep_190.csv";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast("Đã tải file CSV (190 câu hỏi)");
+  }
+
+  function downloadSelfHtml() {
+    const html = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    const blob = new Blob([html], { type: "text/html;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "quiz_khoi_nghiep.html";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast("Đã tải file quiz_khoi_nghiep.html");
+  }
+
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(okMsg)).catch(() => fallbackCopy(text, okMsg));
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+
+  function fallbackCopy(text, okMsg) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); showToast(okMsg); } catch (e) { showToast("Không thể copy tự động."); }
+    ta.remove();
+  }
+
+  function goHome() {
+    clearInterval(timerInterval);
+    clearTimeout(autoNextTimeout);
+    session = null;
+    renderSetup();
+    showView("viewSetup");
+  }
+
+  // Event listeners
+  $("btnHome").addEventListener("click", goHome);
+  $("btnResultHome").addEventListener("click", goHome);
+  $("btnBankBack").addEventListener("click", goHome);
+  $("btnBank").addEventListener("click", openBank);
+
+  $("btnTheme").addEventListener("click", () => {
+    const next = document.body.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    store.theme = next;
+    saveStore();
+    applyTheme(next);
+  });
+
+  // Share modal
+  $("btnShareModal").addEventListener("click", () => {
+    const baseUrl = location.href.startsWith("http") ? location.href.split("#")[0] : "quiz_khoi_nghiep.html";
+    $("shareUrlInput").value = baseUrl + buildConfigHash();
+    $("shareModal").classList.remove("hidden");
+  });
+  ["btnCloseShare", "btnShareDone"].forEach(id => {
+    $(id).addEventListener("click", () => $("shareModal").classList.add("hidden"));
+  });
+  $("shareModal").addEventListener("click", e => {
+    if (e.target === $("shareModal")) $("shareModal").classList.add("hidden");
+  });
+  $("btnCopyShareUrl").addEventListener("click", () => {
+    copyText($("shareUrlInput").value, "Đã copy đường dẫn cấu hình đề!");
+  });
+  $("btnDownloadCopy").addEventListener("click", downloadSelfHtml);
+
+  // Confirm submit modal
+  $("btnCancelSubmit").addEventListener("click", () => $("confirmModal").classList.add("hidden"));
+  $("btnConfirmSubmit").addEventListener("click", finishQuiz);
+  $("confirmModal").addEventListener("click", e => {
+    if (e.target === $("confirmModal")) $("confirmModal").classList.add("hidden");
+  });
+
+  // Setup controls
+  document.querySelectorAll(".mode-card").forEach(btn => {
+    btn.addEventListener("click", () => {
+      config.mode = btn.dataset.mode;
+      renderSetup();
+    });
+  });
+
+  document.querySelectorAll("#sourceTabs .chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      config.source = btn.dataset.source;
+      renderSetup();
+    });
+  });
+
+  $("btnSelectAllCh").addEventListener("click", () => {
+    config.chapters = new Set(CHAPTERS.map(c => c.num));
+    renderSetup();
+  });
+  $("btnClearCh").addEventListener("click", () => {
+    config.chapters.clear();
+    renderSetup();
+  });
+
+  document.querySelectorAll("#countGroup .seg-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      config.count = Number(btn.dataset.count);
+      renderSetup();
+    });
+  });
+
+  $("timerSelect").addEventListener("change", e => {
+    config.timerMin = Number(e.target.value);
+    renderSetup();
+  });
+
+  $("optShuffleQ").addEventListener("change", e => { config.shuffleQ = e.target.checked; });
+  $("optShuffleO").addEventListener("change", e => { config.shuffleO = e.target.checked; });
+  $("optAutoNext").addEventListener("change", e => { config.autoNext = e.target.checked; });
+
+  $("btnCopyConfig").addEventListener("click", () => {
+    const hash = buildConfigHash();
+    const url = (location.href.startsWith("http") ? location.href.split("#")[0] : "https://<ten-mien-cua-ban>/quiz_khoi_nghiep.html") + hash;
+    copyText(url, "Đã copy cấu hình đề: " + hash);
+  });
+
+  $("btnStart").addEventListener("click", () => startQuiz());
+
+  $("btnResume").addEventListener("click", () => {
+    if (store.session) {
+      session = store.session;
+      // Adjust startedAt so elapsed timer stays accurate
+      session.startedAt = Date.now() - (session.elapsedSec || 0) * 1000;
+      enterQuizView();
+    }
+  });
+  $("btnDiscardSession").addEventListener("click", () => {
+    store.session = null;
+    saveStore();
+    renderSetup();
+  });
+
+  // Quiz controls
+  $("btnStarQ").addEventListener("click", toggleStarCurrent);
+  $("btnPrevQ").addEventListener("click", () => {
+    if (!session || session.idx === 0) return;
+    clearTimeout(autoNextTimeout);
+    session.idx--;
+    renderQuizQuestion();
+  });
+  $("btnNextQ").addEventListener("click", () => {
+    if (!session) return;
+    clearTimeout(autoNextTimeout);
+    if (session.idx < session.items.length - 1) {
+      session.idx++;
+      renderQuizQuestion();
+    } else {
+      askSubmitQuiz();
+    }
+  });
+  $("btnSubmitQuiz").addEventListener("click", askSubmitQuiz);
+  $("btnToggleNav").addEventListener("click", () => {
+    navOpen = !navOpen;
+    $("navPanel").classList.toggle("hidden", !navOpen);
+    $("quizLayout").classList.toggle("with-nav", navOpen);
+  });
+
+  // Keyboard shortcuts during quiz
+  document.addEventListener("keydown", e => {
+    if ($("viewQuiz").classList.contains("hidden") || !session) return;
+    if (!$("confirmModal").classList.contains("hidden") || !$("shareModal").classList.contains("hidden")) return;
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+    const k = e.key.toLowerCase();
+    if (["a", "1"].includes(k)) { selectOption(0); }
+    else if (["b", "2"].includes(k)) { selectOption(1); }
+    else if (["c", "3"].includes(k)) { selectOption(2); }
+    else if (["d", "4"].includes(k)) { selectOption(3); }
+    else if (e.key === "ArrowRight") {
+      if (session.idx < session.items.length - 1) {
+        clearTimeout(autoNextTimeout);
+        session.idx++;
+        renderQuizQuestion();
+      }
+    } else if (e.key === "ArrowLeft") {
+      if (session.idx > 0) {
+        clearTimeout(autoNextTimeout);
+        session.idx--;
+        renderQuizQuestion();
+      }
+    } else if (k === "s") {
+      toggleStarCurrent();
+    }
+  });
+
+  // Result controls
+  $("btnRetryWrong").addEventListener("click", () => {
+    if (!lastResult || lastResult.wrongIds.length === 0) return;
+    const pool = lastResult.wrongIds.map(id => Q_BY_ID.get(id)).filter(Boolean);
+    startQuiz(pool, "practice");
+  });
+  $("btnRetake").addEventListener("click", () => startQuiz());
+  $("btnCopyResult").addEventListener("click", () => {
+    if (!lastResult) return;
+    const r = lastResult;
+    const txt = `Kết quả Trắc nghiệm Khởi nghiệp & Văn hóa KD\n• Điểm: ${r.score10.toFixed(1)}/10 (${r.pct}%)\n• Đúng: ${r.correct} | Sai: ${r.wrong} | Bỏ qua: ${r.blank}\n• Thời gian: ${formatMMSS(r.elapsed)}`;
+    copyText(txt, "Đã copy kết quả để chia sẻ!");
+  });
+
+  document.querySelectorAll("#reviewFilterTabs .chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      reviewFilter = btn.dataset.rf;
+      document.querySelectorAll("#reviewFilterTabs .chip").forEach(el => el.classList.toggle("active", el === btn));
+      renderReviewList();
+    });
+  });
+
+  // Bank controls
+  $("bankSearch").addEventListener("input", renderBankList);
+  $("bankChapFilter").addEventListener("change", renderBankList);
+  document.querySelectorAll("#bankQuickFilters .chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      bankQuickFilter = btn.dataset.bf;
+      document.querySelectorAll("#bankQuickFilters .chip").forEach(el => el.classList.toggle("active", el === btn));
+      renderBankList();
+    });
+  });
+  $("btnBankToggleAns").addEventListener("click", () => {
+    bankHideAns = !bankHideAns;
+    $("btnBankToggleAns").textContent = bankHideAns ? "Hiện tất cả đáp án" : "Ẩn đáp án";
+    renderBankList();
+  });
+  $("btnExportCsv").addEventListener("click", exportCsv);
+  $("btnPrintBank").addEventListener("click", () => window.print());
+
+  // Init
+  initBankDropdown();
+  parseHashConfig();
+  renderSetup();
+})();
+</script>
+</body>
+</html>
